@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | İNKA Danışmanlık & Medya</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="İNKA Danışmanlık & Medya ile iletişime geçin. Maslak Spine Tower ofis adresimiz, telefon, e-posta, WhatsApp ve online proje başvuru formu.">
+    <meta name="keywords" content="iletişim, inka iletişim, spine tower maslak, danışmanlık teklif, medya prodüksiyon teklif, inka adres">
+    <meta name="author" content="İNKA">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../images/inka-logo-transparent.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet.js Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="iletisim">
+
+    <!-- ===== Full-Page Logo Background Watermark ===== -->
+    <div class="body-logo-watermark" aria-hidden="true">
+        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
+        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo-area">
+                <img src="../images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="../index.html" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="portfoy.html" class="nav-link" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="iletisim.html" class="nav-link active" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </nav>
+            
+            <div class="lang-switcher">
+                <button id="langBtn" class="lang-btn" aria-label="Dil Değiştir">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section sec-padding grid-mesh" style="padding-top: calc(var(--header-height) + 60px);">
+            <div class="ambient-glow glow-3"></div>
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle" data-i18n="contact_subtitle">İletişime Geçin</span>
+                    <h1 class="section-title" data-i18n="contact_title">Bizimle İletişim Kurun</h1>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="contact-grid grid-2">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper scroll-reveal left">
+                        <h2 data-i18n="contact_form_heading" style="font-size: 1.6rem; margin-bottom: 12px;">Projenizi Konuşalım</h2>
+                        <p data-i18n="contact_form_desc">Hizmetlerimiz hakkında daha fazla bilgi almak veya iş birliği yapmak için formu doldurabilirsiniz. Ekiplerimiz size en kısa sürede dönüş sağlayacaktır.</p>
+                        
+                        <form id="contactForm" class="contact-form" novalidate style="margin-top: 24px;">
+                            <div class="form-group">
+                                <label for="name" data-i18n="form_name">Adınız Soyadınız *</label>
+                                <input type="text" id="name" name="name" required placeholder="Adınız ve Soyadınız">
+                                <span class="error-msg" id="nameError" data-i18n="form_error_name">Lütfen adınızı girin.</span>
+                            </div>
+                            
+                            <div class="form-row grid-2">
+                                <div class="form-group">
+                                    <label for="email" data-i18n="form_email">E-posta Adresiniz *</label>
+                                    <input type="email" id="email" name="email" required placeholder="ornek@alanadi.com">
+                                    <span class="error-msg" id="emailError" data-i18n="form_error_email">Geçerli bir e-posta adresi girin.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" data-i18n="form_phone">Telefon Numaranız</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="0555 555 55 55">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interest" data-i18n="form_interest">İlgilendiğiniz Hizmet Alanı *</label>
+                                <select id="interest" name="interest" required>
+                                    <option value="" disabled selected data-i18n="form_select_opt">Hizmet Seçiniz</option>
+                                    <option value="Danışmanlık" data-i18n="form_opt_cons">İNKA Danışmanlık (Strateji, IK, Finans, Eğitim)</option>
+                                    <option value="Medya" data-i18n="form_opt_med">İNKA Medya (Video, Sosyal Medya, Reklam, Marka)</option>
+                                    <option value="Ortak Proje" data-i18n="form_opt_both">Her İkisi / Entegre Proje</option>
+                                </select>
+                                <span class="error-msg" id="interestError" data-i18n="form_error_interest">Lütfen bir hizmet seçin.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" data-i18n="form_msg">Mesajınız *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Projeniz veya sorunuz hakkında detaylar..."></textarea>
+                                <span class="error-msg" id="messageError" data-i18n="form_error_msg">Lütfen mesajınızı yazın.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                                <span class="btn-text" data-i18n="form_submit">Mesaj Gönder</span>
+                                <span class="btn-spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info & Map -->
+                    <div class="contact-info-wrapper scroll-reveal right">
+                        <div class="info-cards">
+                            <!-- Card 1 -->
+                            <div class="info-card">
+                                <i class="fa-solid fa-location-dot info-icon"></i>
+                                <div>
+                                    <h4 data-i18n="info_address_title">Ofis Adresi</h4>
+                                    <p>Maslak Mahallesi, Büyükdere Caddesi, No:243, Spine Tower, Sarıyer / İstanbul</p>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="info-card">
+                                <i class="fa-solid fa-phone info-icon"></i>
+                                <div>
+                                    <h4 data-i18n="info_phone_title">Telefon & E-posta</h4>
+                                    <p>+90 (212) 555 4652<br>info@inkadanismanlikmedya.com</p>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="info-card">
+                                <i class="fa-brands fa-whatsapp info-icon text-green"></i>
+                                <div>
+                                    <h4>WhatsApp Destek</h4>
+                                    <p><a href="https://wa.me/905555555555" target="_blank" class="whatsapp-link">+90 (555) 555 5555 <i class="fa-solid fa-up-right-from-square"></i></a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Map Container -->
+                        <div class="map-wrapper">
+                            <div id="map" class="map-container"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid grid-4">
+            <div class="footer-about">
+                <a href="../index.html" class="footer-logo">
+                    <img src="../images/inka-logo-transparent.png" alt="İNKA Logo">
+                    <span>İNKA</span>
+                </a>
+                <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-i18n="footer_links_title">Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="medya.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-services">
+                <h4 data-i18n="footer_serv_title">Hizmetlerimiz</h4>
+                <ul>
+                    <li data-i18n="cons_serv1_title">Kurumsal Strateji ve Yönetim</li>
+                    <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
+                    <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
+                    <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
+                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_news_title">E-Bülten Üyeliği</h4>
+                <p data-i18n="footer_news_desc">Gelişmelerden ve sektör analizlerinden haberdar olmak için e-bültenimize kaydolun.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail">
+                    <button type="submit" aria-label="Kaydol"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; 2026 İNKA Danışmanlık & Medya. <span data-i18n="footer_rights">Tüm Hakları Saklıdır.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Side Quick Contact & Social Dock -->
+    <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
+        </a>
+        <!-- Mail -->
+        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
+        </a>
+        <!-- Phone -->
+        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
+            <i class="fa-solid fa-phone"></i>
+            <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
+        </a>
+        <!-- Instagram -->
+        <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-insta" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+            <span class="dock-tooltip" data-i18n="dock_insta">Instagram (@inkagrup)</span>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <span class="dock-tooltip" data-i18n="dock_linkedin">LinkedIn Sayfamız</span>
+        </a>
+        <!-- YouTube -->
+        <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-yt" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+            <span class="dock-tooltip" data-i18n="dock_yt">YouTube Kanalımız</span>
+        </a>
+    </aside>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Leaflet.js Map JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Translations & Main JS Application -->
+    <script src="../js/translations.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

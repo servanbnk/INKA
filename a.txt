@@ -1,0 +1,197 @@
+Bu projeyi yeniden oluşturma. Mevcut tasarımı, renkleri, animasyonları ve kod yapısını koruyarak geliştir.
+
+## Önemli
+
+* Mevcut UI/UX bozulmayacak.
+* Var olan component yapısı korunacak.
+* Responsive yapı korunacak.
+* Mevcut sayfalar silinmeyecek.
+* Sadece eksik özellikler eklenecek ve SEO geliştirilecek.
+
+---
+
+# Şirket Yapısı
+
+Marka adı:
+
+**İnka Danışmanlık**
+
+Şirket sadece danışmanlık vermiyor.
+
+Aynı zamanda;
+
+* Yazılım Geliştirme
+* Yapay Zekâ Çözümleri
+* Medya Hizmetleri
+* Dijital Pazarlama
+* Kurumsal Danışmanlık
+
+alanlarında faaliyet gösteriyor.
+
+Ana sayfada ve tüm içeriklerde bu yapı net şekilde hissedilmeli.
+
+---
+
+# Medya Bölümünü Güçlendir
+
+Google'ın şirketi medya ajansı olarak da algılaması için yeni içerik yapısı oluştur.
+
+"Hizmetler" bölümüne aşağıdaki hizmetleri ekle.
+
+## Medya
+
+* Sosyal Medya Yönetimi
+* Dijital Pazarlama
+* Video Prodüksiyon
+* Kurumsal Tanıtım Filmi
+* Reklam Filmi
+* Drone Çekimi
+* Fotoğraf Çekimi
+* Kurumsal Kimlik Tasarımı
+* İçerik Üretimi
+
+Her hizmet için açıklama kartı oluştur.
+
+---
+
+# Yeni Sayfalar
+
+SEO amacıyla aşağıdaki sayfaları ekle.
+
+## Medya
+
+/medya
+
+/medya/sosyal-medya-yonetimi
+
+/medya/video-produksiyon
+
+/medya/reklam-filmi
+
+/medya/drone-cekimi
+
+/medya/fotograf-cekimi
+
+
+---
+
+## Yazılım
+
+/yazilim
+
+/yazilim/web-yazilim
+
+/yazilim/web-tasarim
+
+/yazilim/mobil-uygulama
+
+/yazilim/e-ticaret
+
+---
+
+
+
+---
+
+# Blog Sistemi
+
+Mevcut blog yapısı varsa geliştir.
+
+Yoksa ekle.
+
+Kategori sistemi oluştur.
+
+* Medya
+* Yazılım
+* Dijital Pazarlama
+* Teknoloji
+
+Örnek içerikler hazırlansın.
+
+---
+
+# SEO
+
+Her sayfada aşağıdakiler eksiksiz olsun.
+
+* SEO Title
+* Meta Description
+* Open Graph
+* Canonical URL
+* Structured Data (Schema.org)
+* Breadcrumb
+* Organization Schema
+* LocalBusiness Schema
+
+---
+
+Ana Sayfa SEO
+
+Title
+
+İnka Danışmanlık | Yazılım, Medya ve Yapay Zekâ Çözümleri
+
+Description
+
+İnka Danışmanlık; web yazılım, mobil uygulama, yapay zekâ, sosyal medya yönetimi, video prodüksiyon, reklam hizmetleri ve kurumsal danışmanlık alanlarında profesyonel çözümler sunmaktadır.
+
+---
+
+# Teknik SEO
+
+Projeye aşağıdakileri ekle.
+
+* sitemap.xml
+* robots.txt
+* otomatik canonical
+* lazy loading
+* semantic HTML
+* alt text
+* breadcrumb
+* schema markup
+* dinamik meta yönetimi
+
+---
+
+# Performans
+
+PageSpeed ve Lighthouse skorlarını artıracak optimizasyonlar yap.
+
+* Gereksiz JavaScript kaldır.
+* Görseller optimize edilsin.
+* Kod bölünsün (code splitting).
+* Dinamik import kullanılsın.
+* Cache stratejileri uygulansın.
+
+---
+
+# Kullanıcı Deneyimi
+
+Ana sayfada aşağıdaki bölümleri ekle veya güçlendir.
+
+* Neden İnka?
+* Çalışma Sürecimiz
+* Referanslarımız
+* Tamamlanan Projeler
+* Sık Sorulan Sorular
+* Müşteri Yorumları
+* Blogdan Son Yazılar
+* Güçlü çağrı alanları (CTA)
+
+---
+
+# İletişim
+
+WhatsApp butonu
+
+Teklif Al Formu
+
+Hızlı İletişim Formu
+
+Google Maps
+
+Sosyal Medya Bağlantıları
+
+---
+
+Tüm geliştirmeler mevcut tasarım dilini bozmayacak şekilde yapılsın. Yeni eklenen sayfalar, bileşenler ve SEO yapısı mevcut kod mimarisiyle uyumlu olsun. Kod temiz, modüler ve ölçeklenebilir yazılsın.

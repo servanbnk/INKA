@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portföy | İNKA Danışmanlık & Medya</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="İNKA Danışmanlık & Medya başarı hikayeleri ve portföyü. Kurumsal yönetim, dijital pazarlama, video prodüksiyon ve marka projelerimizi inceleyin.">
+    <meta name="keywords" content="portföy, başarı hikayeleri, vaka analizleri, danışmanlık projeleri, medya çalışmaları, inka referanslar">
+    <meta name="author" content="İNKA">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../images/inka-logo-transparent.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="portfoy">
+
+    <!-- ===== Full-Page Logo Background Watermark ===== -->
+    <div class="body-logo-watermark" aria-hidden="true">
+        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
+        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo-area">
+                <img src="../images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="../index.html" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="portfoy.html" class="nav-link active" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="iletisim.html" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </nav>
+            
+            <div class="lang-switcher">
+                <button id="langBtn" class="lang-btn" aria-label="Dil Değiştir">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Portfolio Showcase Section -->
+        <section id="portfolio" class="portfolio-section sec-padding dark-bg" style="padding-top: calc(var(--header-height) + 60px);">
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle primary-color" data-i18n="port_subtitle">Sinematik Portföy</span>
+                    <h1 class="section-title" data-i18n="port_title">Kısa Film & Belgesel Yapımlarımız</h1>
+                    <div class="title-line primary-line"></div>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div class="portfolio-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tümü</button>
+                    <button class="filter-btn" data-filter="kisa-film" data-i18n="filter_kisa_film">Kısa Film</button>
+                    <button class="filter-btn" data-filter="belgesel" data-i18n="filter_belgesel">Belgesel</button>
+                </div>
+                
+                <!-- Portfolio Grid (Pure Cinema & Documentaries) -->
+                <div class="portfolio-grid grid-3 scroll-reveal">
+                    
+                    <!-- Production 1 (Short Film) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="kokler-ve-golgeler" data-category="kisa-film">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="kokler-ve-golgeler" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="Kökler ve Gölgeler">
+                                <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_film">Kısa Film</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p7_title">Kökler ve Gölgeler - Kısa Film</h3>
+                                <p class="port-card-desc">Modern hayat ile geleneksel kökler arasında sıkışan bir ustanın içsel yolculuğunu anlatan, festivallerde övgü toplayan ödüllü kısa filmimiz.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 2 (Documentary Series) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="anadolunun-zanaatkarlari" data-category="belgesel">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="anadolunun-zanaatkarlari" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 26 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Anadolu'nun Zanaatkarları">
+                                <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_doc">Belgesel Serisi</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p8_title">Anadolu'nun Zanaatkarları - Belgesel Serisi</h3>
+                                <p class="port-card-desc">Kaybolmaya yüz tutmuş kadim el sanatlarını ve ustalarını mercek altına alan, 8 ilde 6 ayda çekilen 4 bölümlük belgesel serimiz.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 3 (Nature Documentary) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="sessiz-ciglik" data-category="belgesel">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="sessiz-ciglik" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 18 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Sessiz Çığlık">
+                                <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_doc">Çevre Belgeseli</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p9_title">Sessiz Çığlık - Çevre Belgeseli</h3>
+                                <p class="port-card-desc">Biyoçeşitlilik ve iklim krizine tanıklık eden, nefes kesici 4K drone çekimleriyle zenginleştirilmiş ekolojik belgeselimiz.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 4 (Short Film / Drama) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="donusumun-esiginde" data-category="kisa-film">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="donusumun-esiginde" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 21 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="Dönüşümün Eşiğinde">
+                                <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_film">Kısa Film</span> • <span>2026</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p10_title">Dönüşümün Eşiğinde - Kısa Film</h3>
+                                <p class="port-card-desc">Metropolün hızında birbirine teğet geçen üç farklı insanın aynı dönüm noktasında aldıkları radikal kararları konu alan psikolojik drama.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 5 (History Documentary) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="hafizanin-izinde" data-category="belgesel">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="hafizanin-izinde" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 24 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80" alt="Hafızanın İzinde">
+                                <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_doc">Tarih & Arkeoloji</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p11_title">Hafızanın İzinde - Arkeoloji Belgeseli</h3>
+                                <p class="port-card-desc">Tarihi İpek Yolu kervansaraylarını ve terkedilmiş antik yerleşimlerin sırlarını arkeolojik bulgularla perdeye aktaran derinlikli belgesel.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 6 (Neo-Noir Short Film) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="gece-ve-sehir" data-category="kisa-film">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="gece-ve-sehir" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 16 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80" alt="Gece ve Şehir">
+                                <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_film">Neo-Noir Kısa Film</span> • <span>2026</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p12_title">Gece ve Şehir - Kısa Film</h3>
+                                <p class="port-card-desc">Şehrin gece silüetinde gerçekleşen gizemli bir karşılaşmanın ve kayıp bir emanetin peşindeki atmosferik sinematik kovalamaca.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid grid-4">
+            <div class="footer-about">
+                <a href="../index.html" class="footer-logo">
+                    <img src="../images/inka-logo-transparent.png" alt="İNKA Logo">
+                    <span>İNKA</span>
+                </a>
+                <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-i18n="footer_links_title">Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="medya.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-services">
+                <h4 data-i18n="footer_serv_title">Hizmetlerimiz</h4>
+                <ul>
+                    <li data-i18n="cons_serv1_title">Kurumsal Strateji ve Yönetim</li>
+                    <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
+                    <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
+                    <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
+                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_news_title">E-Bülten Üyeliği</h4>
+                <p data-i18n="footer_news_desc">Gelişmelerden ve sektör analizlerinden haberdar olmak için e-bültenimize kaydolun.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail">
+                    <button type="submit" aria-label="Kaydol"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; 2026 İNKA Danışmanlık & Medya. <span data-i18n="footer_rights">Tüm Hakları Saklıdır.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Portfolio Details Modal Lightbox (Images) -->
+    <div id="portfolioModal" class="portfolio-modal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content-wrapper">
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Project Image">
+            </div>
+            <div class="modal-info-container">
+                <span class="modal-cat" id="modalCat">Kategori</span>
+                <h3 id="modalTitle">Proje Başlığı</h3>
+                <p id="modalDesc">Proje açıklaması detayları burada yer alacaktır. İşletmenizin verimliliğini artırmaya yönelik yaptığımız çalışmalar.</p>
+                <a href="iletisim.html" class="btn btn-primary" id="modalActionBtn" data-i18n="modal_btn">Detaylı Bilgi Al</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- YouTube Video Lightbox & Film Dossier Modal (Cinema & Documentaries) -->
+    <div id="videoLightboxModal" class="video-lightbox-modal">
+        <div class="video-modal-backdrop"></div>
+        <div class="video-modal-dialog">
+            <button class="video-modal-close-btn" id="videoLightboxClose" aria-label="Kapat">&times;</button>
+            <div class="video-modal-scrollable">
+                <!-- Video Player Container -->
+                <div class="video-iframe-responsive">
+                    <iframe id="videoLightboxIframe" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                
+                <!-- Film Header & Metadata -->
+                <div class="video-modal-meta">
+                    <div class="video-modal-top-tags">
+                        <span class="video-modal-cat" id="videoLightboxCat">Kısa Film</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxDuration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxYear"><i class="fa-regular fa-calendar"></i> 2025</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxGenre"><i class="fa-solid fa-masks-theater"></i> Drama</span>
+                    </div>
+                    <h3 class="video-modal-title" id="videoLightboxTitle">Yapım Başlığı</h3>
+                    <p class="video-modal-subtitle" id="videoLightboxSubtitle">Yapım Alt Başlığı</p>
+                    <p class="video-modal-desc" id="videoLightboxDesc">Yapım özet bilgisi.</p>
+                </div>
+
+                <!-- Dossier Navigation Tabs -->
+                <div class="dossier-nav-wrapper">
+                    <div class="dossier-tab-nav">
+                        <button class="dossier-tab active" data-tab="article">
+                            <i class="fa-solid fa-book-open"></i> <span data-i18n="tab_article">Film Yazısı & Hikaye</span>
+                        </button>
+                        <button class="dossier-tab" data-tab="credits">
+                            <i class="fa-solid fa-clapperboard"></i> <span data-i18n="tab_credits">Künye & Ekip</span>
+                        </button>
+                        <button class="dossier-tab" data-tab="awards">
+                            <i class="fa-solid fa-trophy"></i> <span data-i18n="tab_awards">Festivaller & Ödüller</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dossier Tab Content Panes -->
+                <div class="dossier-body">
+                    <!-- Pane 1: Full Article & Story -->
+                    <div class="dossier-pane active" id="dossierPane_article">
+                        <div class="dossier-article-wrapper" id="dossierArticleContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+
+                    <!-- Pane 2: Credits & Production Team -->
+                    <div class="dossier-pane" id="dossierPane_credits">
+                        <div id="dossierCreditsContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+
+                    <!-- Pane 3: Festivals & Awards -->
+                    <div class="dossier-pane" id="dossierPane_awards">
+                        <div id="dossierAwardsContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Side Quick Contact & Social Dock -->
+    <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
+        </a>
+        <!-- Mail -->
+        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
+        </a>
+        <!-- Phone -->
+        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
+            <i class="fa-solid fa-phone"></i>
+            <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
+        </a>
+        <!-- Instagram -->
+        <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-insta" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+            <span class="dock-tooltip" data-i18n="dock_insta">Instagram (@inkagrup)</span>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <span class="dock-tooltip" data-i18n="dock_linkedin">LinkedIn Sayfamız</span>
+        </a>
+        <!-- YouTube -->
+        <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-yt" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+            <span class="dock-tooltip" data-i18n="dock_yt">YouTube Kanalımız</span>
+        </a>
+    </aside>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Translations & Main JS Application -->
+    <script src="../js/translations.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

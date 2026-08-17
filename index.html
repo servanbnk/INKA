@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İNKA Danışmanlık & Medya | Kurumsal Danışmanlık ve Medya</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="İNKA Danışmanlık & Medya - Kurumsal strateji, insan kaynakları danışmanlığı, video prodüksiyon, dijital pazarlama ve marka tasarımı hizmetleri sunan öncü kuruluş.">
+    <meta name="keywords" content="danışmanlık, medya, video prodüksiyon, insan kaynakları, kurumsal strateji, dijital pazarlama, sosyal medya yönetimi, inka">
+    <meta name="author" content="İNKA">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./images/inka-logo-transparent.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet.js Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+
+    <!-- ===== Full-Page Logo Background Watermark ===== -->
+    <div class="body-logo-watermark" aria-hidden="true">
+        <img src="./images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
+        <img src="./images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-area">
+                <img src="./images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link active" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="pages/hakkimizda.html" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="pages/danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="pages/medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="./insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="pages/portfoy.html" class="nav-link" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="pages/iletisim.html" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </nav>
+            
+            <div class="lang-switcher">
+                <button id="langBtn" class="lang-btn" aria-label="Dil Değiştir">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section grid-mesh">
+            <div class="hero-background">
+                <div class="hero-bg-overlay"></div>
+                <img src="./images/inka.png" alt="İNKA Arka Plan" class="hero-bg-img">
+            </div>
+            
+            <div class="container hero-container-grid">
+                <div class="hero-content-left scroll-reveal left">
+                    <div class="hero-subtag-pill">
+                        <i class="fa-solid fa-landmark"></i>
+                        <span data-i18n="hero_subtag">Kurumsal Strateji & Çözüm Ortaklığı</span>
+                    </div>
+                    <h1 class="hero-title" data-i18n="hero_title">İNKA DANIŞMANLIK</h1>
+                    <p class="hero-desc" data-i18n="hero_desc">Kurumsal dönüşüm, finansal sürdürülebilirlik ve insan sermayesi yönetiminde veriye dayalı stratejik rehberlik.</p>
+                    <div class="hero-btns">
+                        <a href="pages/danismanlik.html" class="btn btn-cream" data-i18n="hero_btn_explore">Danışmanlık Hizmetleri <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="pages/iletisim.html" class="btn btn-outline" data-i18n="hero_btn_contact">Bizimle İletişime Geçin</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual-right scroll-reveal right">
+                    <div class="hero-services-panel">
+                        <div class="panel-header">
+                            <div class="panel-brand">
+                                <i class="fa-solid fa-landmark panel-pillar-icon"></i>
+                                <span>İNKA DANIŞMANLIK</span>
+                            </div>
+                            <span class="panel-tag">Hizmetlerimiz</span>
+                        </div>
+                        
+                        <!-- Service Card 1: Stratejik Yönetim -->
+                        <div class="hero-service-card">
+                            <div class="hero-card-head">
+                                <span class="hero-card-icon"><i class="fa-solid fa-chess-knight"></i></span>
+                                <h3 class="hero-card-title" data-i18n="badge_feat_1">Stratejik Yönetim</h3>
+                            </div>
+                            <p class="hero-card-desc" data-i18n="hero_feat1_desc">Kurumsal yapılanma, büyüme stratejileri ve pazar konumlandırması.</p>
+                        </div>
+
+                        <!-- Service Card 2: Finansal Analiz -->
+                        <div class="hero-service-card">
+                            <div class="hero-card-head">
+                                <span class="hero-card-icon"><i class="fa-solid fa-chart-line"></i></span>
+                                <h3 class="hero-card-title" data-i18n="badge_feat_2">Finansal Analiz</h3>
+                            </div>
+                            <p class="hero-card-desc" data-i18n="hero_feat2_desc">Nakit akış modellemesi, mali risk yönetimi ve verimlilik planlaması.</p>
+                        </div>
+
+                        <!-- Service Card 3: Yetenek Yönetimi -->
+                        <div class="hero-service-card">
+                            <div class="hero-card-head">
+                                <span class="hero-card-icon"><i class="fa-solid fa-users-gear"></i></span>
+                                <h3 class="hero-card-title" data-i18n="badge_feat_3">Yetenek Yönetimi</h3>
+                            </div>
+                            <p class="hero-card-desc" data-i18n="hero_feat3_desc">Organizasyonel mimari, liderlik gelişimi ve performans sistemleri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <a href="#about-overview" aria-label="Scroll Down"><i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- About Overview Section -->
+        <section id="about-overview" class="about-section sec-padding grid-mesh">
+            <div class="ambient-glow glow-1"></div>
+            <div class="ambient-glow glow-2"></div>
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle" data-i18n="about_subtitle">Biz Kimiz?</span>
+                    <h2 class="section-title" data-i18n="about_title">İNKA Danışmanlık & Medya</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="about-grid grid-2">
+                    <div class="about-text scroll-reveal left">
+                        <h3 data-i18n="about_heading">Fikirleri Değere, Hikayeleri Başarıya Dönüştürüyoruz</h3>
+                        <p data-i18n="about_text_1">İNKA, iki güçlü ayağıyla kurumlara uçtan uca destek sunan yenilikçi bir çözüm ortağıdır. Danışmanlık departmanımızla iş süreçlerinizi optimize ediyor, kurumsal yapınızı güçlendiriyor ve geleceğe yönelik stratejik hedeflerinizi tasarlıyoruz.</p>
+                        <p data-i18n="about_text_2">Medya departmanımız ile ise markanızın dijital dünyadaki yüzünü şekillendiriyoruz. Stratejik bakış açımızla kreatif vizyonumuzu birleştirerek, markanıza değer katan video prodüksiyonları, dijital kampanyalar ve kreatif tasarımlar üretiyoruz.</p>
+                        
+                        <div class="about-features">
+                            <div class="feat-item">
+                                <i class="fa-solid fa-shield-halved feat-icon"></i>
+                                <div>
+                                    <h5 data-i18n="about_feat1_title">Güvenilir Çözüm Ortağı</h5>
+                                    <p data-i18n="about_feat1_desc">Tüm süreçlerde şeffaflık ve yüksek iş ahlakı ilkeleriyle çalışıyoruz.</p>
+                                </div>
+                            </div>
+                            <div class="feat-item">
+                                <i class="fa-solid fa-lightbulb feat-icon"></i>
+                                <div>
+                                    <h5 data-i18n="about_feat2_title">Kreatif ve Stratejik Uyum</h5>
+                                    <p data-i18n="about_feat2_desc">Veriye dayalı analizleri yaratıcı medya çözümleriyle harmanlıyoruz.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 30px;">
+                            <a href="pages/hakkimizda.html" class="btn btn-primary" data-i18n="about_btn_more">Daha Fazla Bilgi <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visual scroll-reveal right">
+                        <div class="visual-stack">
+                            <img src="./images/inka.png" alt="İNKA Tanıtım Görseli" class="main-visual-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Division: Danışmanlık Overview -->
+        <section id="danismanlik-overview" class="division-section danismanlik-section sec-padding dark-bg grid-mesh">
+            <div class="ambient-glow glow-3"></div>
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle primary-color" data-i18n="cons_subtitle">Geleceği Planlayın</span>
+                    <h2 class="section-title" data-i18n="cons_title">İNKA Danışmanlık</h2>
+                    <div class="title-line primary-line"></div>
+                </div>
+                
+                <div class="services-intro scroll-reveal" style="max-width: 850px; margin: 0 auto 40px; text-align: center;">
+                    <div class="intro-text">
+                        <p data-i18n="cons_intro_p">Değişen pazar koşullarında işletmenizin rekabet gücünü koruması ve sürdürülebilir büyüme yakalaması için uzman kadromuzla yanınızdayız. Stratejik kararlardan operasyonel verimliliğe kadar her adımda veriye dayalı analitik yaklaşımlar sunuyoruz.</p>
+                        <div style="margin-top: 24px;">
+                            <a href="pages/danismanlik.html" class="btn btn-primary" data-i18n="cons_btn_all">Tüm Danışmanlık Hizmetleri <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-grid grid-4 scroll-reveal">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3 data-i18n="cons_serv1_title">Kurumsal Strateji ve Yönetim</h3>
+                        <p data-i18n="cons_serv1_desc">İşletmenizin mevcut durum analizini yaparak büyüme hedefleri, pazar konumlandırması ve yol haritalarını tasarlıyoruz.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3 data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</h3>
+                        <p data-i18n="cons_serv2_desc">Organizasyon şeması, performans değerlendirme sistemleri, yetenek yönetimi ve IK süreçlerinin yapılandırılması.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-calculator"></i></div>
+                        <h3 data-i18n="cons_serv3_title">Finansal Danışmanlık</h3>
+                        <p data-i18n="cons_serv3_desc">Nakit akış yönetimi, mali analizler, bütçeleme sistemleri ve maliyet azaltma stratejilerinin uygulanması.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3 data-i18n="cons_serv4_title">Kurumsal Akademi ve Eğitim</h3>
+                        <p data-i18n="cons_serv4_desc">Liderlik geliştirme, satış teknikleri ve kurumsal iletişim konularında ekiplerinize özel eğitim programları.</p>
+                    </div>
+                </div>
+                
+                <div class="div-branding scroll-reveal">
+                    <img src="./images/inka alan.png" alt="İNKA Danışmanlık Logosu" class="div-brand-img logo-filter-left">
+                </div>
+            </div>
+        </section>
+
+        <!-- Division: Medya Overview -->
+        <section id="medya-overview" class="division-section medya-section sec-padding grid-mesh">
+            <div class="ambient-glow glow-1"></div>
+            <div class="ambient-glow glow-2"></div>
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle secondary-color" data-i18n="med_subtitle">Kreatif Dünyayı Keşfedin</span>
+                    <h2 class="section-title" data-i18n="med_title">İNKA Medya</h2>
+                    <div class="title-line secondary-line"></div>
+                </div>
+                
+                <div class="services-intro scroll-reveal" style="max-width: 850px; margin: 0 auto 40px; text-align: center;">
+                    <div class="intro-text">
+                        <p data-i18n="med_intro_p">Medya dünyasındaki gücümüzle markanızın sesini yükseltiyoruz. Yüksek kaliteli video prodüksiyonlarından yaratıcı sosyal medya stratejilerine kadar, hedef kitlenizle kalıcı bağlar kuracak çarpıcı içerikler tasarlıyoruz.</p>
+                        <div style="margin-top: 24px;">
+                            <a href="pages/medya.html" class="btn btn-primary" data-i18n="med_btn_all">Tüm Medya Hizmetleri <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-grid grid-4 scroll-reveal">
+                    <div class="service-card dark">
+                        <div class="service-icon text-teal"><i class="fa-solid fa-video"></i></div>
+                        <h3 data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</h3>
+                        <p data-i18n="med_serv1_desc">Tanıtım filmleri, YouTube programları, sosyal medya video serileri ve kurumsal etkinlik çekimleri.</p>
+                    </div>
+                    <div class="service-card dark">
+                        <div class="service-icon text-teal"><i class="fa-solid fa-share-nodes"></i></div>
+                        <h3 data-i18n="med_serv2_title">Sosyal Medya Yönetimi</h3>
+                        <p data-i18n="med_serv2_desc">Aylık içerik planlaması, grafik tasarım, etkileşim yönetimi ve marka dili oluşturma.</p>
+                    </div>
+                    <div class="service-card dark">
+                        <div class="service-icon text-teal"><i class="fa-solid fa-bullhorn"></i></div>
+                        <h3 data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</h3>
+                        <p data-i18n="med_serv3_desc">Meta (Facebook/Instagram), Google ve TikTok reklam kampanyalarının yönetimi ve raporlanması.</p>
+                    </div>
+                    <div class="service-card dark">
+                        <div class="service-icon text-teal"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 data-i18n="med_serv4_title">Marka Kimliği Tasarımı</h3>
+                        <p data-i18n="med_serv4_desc">Logo tasarımı, kurumsal kimlik kılavuzları, ambalaj ve basılı materyal tasarımı.</p>
+                    </div>
+                </div>
+                
+                <div class="div-branding scroll-reveal">
+                    <img src="./images/inka alan.png" alt="İNKA Medya Logosu" class="div-brand-img logo-filter-right">
+                </div>
+            </div>
+        </section>
+
+        <!-- Cinema & Documentary Showcase Section (High-Impact Marketing Block) -->
+        <section id="cinema-showcase" class="cinema-showcase-section sec-padding">
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle secondary-color" data-i18n="cinema_showcase_sub">Sinematik Dünyamız</span>
+                    <h2 class="section-title" data-i18n="cinema_showcase_title">Kısa Film & Belgesel Yapımlarımız</h2>
+                    <div class="title-line secondary-line"></div>
+                    <p class="sec-desc text-center" style="max-width: 750px; margin: 15px auto 0;" data-i18n="cinema_showcase_desc">
+                        Gerçek insan hikayelerinden ilham alan belgeseller ve estetik sinematografiyle yoğrulmuş kısa film projelerimizle duygusal ve görsel derinliği yüksek eserler üretiyoruz.
+                    </p>
+                </div>
+
+                <!-- Spotlight Main Featured Production -->
+                <div class="cinema-spotlight-wrapper scroll-reveal">
+                    <div class="cinema-spotlight-card">
+                        <div class="spotlight-video-thumb play-video-trigger" data-film-id="kokler-ve-golgeler" data-youtube-id="L_LUpnjgPso" data-title-tr="Kökler ve Gölgeler" data-title-en="Roots and Shadows" data-desc-tr="Modern hayat ile geleneksel kökler arasında sıkışan bir ustanın içsel yolculuğunu anlatan, festivallerde övgü toplayan ödüllü kısa filmimiz." data-desc-en="Our award-winning short film exploring the inner journey of a craftsman caught between modern life and traditional roots.">
+                            <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
+                            <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
+                            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="Kökler ve Gölgeler">
+                            <div class="video-play-pulse-btn" title="Yazıyı Oku / Filmi İzle">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="spotlight-content">
+                            <div class="spotlight-kicker">
+                                <span class="spotlight-tag" data-i18n="cinema_spotlight_badge">Öne Çıkan Yapım</span>
+                                <span class="award-badge"><i class="fa-solid fa-trophy"></i> <span data-i18n="cinema_badge_awards">Festival Seçkisi</span></span>
+                            </div>
+                            <h3 class="spotlight-title" data-i18n="cinema_spotlight_title">Kökler ve Gölgeler</h3>
+                            <p class="spotlight-desc" data-i18n="cinema_spotlight_desc">
+                                Modern hayat ile geleneksel kökler arasında sıkışan bir ustanın içsel yolculuğunu anlatan, festivallerde övgü toplayan ödüllü kısa filmimiz.
+                            </p>
+                            <div class="spotlight-actions">
+                                <button class="btn btn-primary play-video-trigger" data-film-id="kokler-ve-golgeler" data-youtube-id="L_LUpnjgPso" data-initial-tab="article">
+                                    <i class="fa-solid fa-play" style="margin-right: 8px;"></i> <span data-i18n="cinema_watch_btn">Filmi İzle</span>
+                                </button>
+                                <button class="btn btn-secondary play-video-trigger" data-film-id="kokler-ve-golgeler" data-youtube-id="L_LUpnjgPso" data-initial-tab="article">
+                                    <i class="fa-solid fa-book-open" style="margin-right: 8px;"></i> <span data-i18n="cinema_read_btn">Yazıyı & Künyeyi Oku</span>
+                                </button>
+                                <a href="pages/portfoy.html?filter=kisa-film" class="btn btn-secondary" data-i18n="cinema_cta_btn" style="border-style: dashed;">
+                                    Tüm Yapımlar <i class="fa-solid fa-arrow-right" style="margin-left: 6px;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Documentary / Cinema Teasers Grid -->
+                <div class="cinema-teaser-grid scroll-reveal">
+                    <!-- Teaser 1 -->
+                    <div class="cinema-teaser-card play-video-trigger" data-film-id="anadolunun-zanaatkarlari" data-youtube-id="ysz5S6PUM-U" data-initial-tab="article">
+                        <div class="teaser-thumb">
+                            <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" alt="Anadolu'nun Zanaatkarları">
+                            <div class="video-play-mini"><i class="fa-solid fa-book-open"></i></div>
+                        </div>
+                        <div class="teaser-info">
+                            <span class="teaser-meta"><i class="fa-regular fa-clock"></i> 26 Dk • <span data-i18n="cinema_badge_doc">Belgesel</span></span>
+                            <h4 class="teaser-title" data-i18n="cinema_doc1_title">Anadolu'nun Zanaatkarları</h4>
+                            <p class="teaser-desc" data-i18n="cinema_doc1_desc">Kaybolmaya yüz tutmuş kadim el sanatlarını ve ustalarını mercek altına alan 4 bölümlük belgesel serimiz.</p>
+                            <span style="font-size: 0.82rem; color: var(--color-primary); font-weight: 600; margin-top: 6px; display: inline-flex; align-items: center; gap: 4px;">
+                                <i class="fa-solid fa-book-open"></i> Yazıyı & Künyeyi Oku →
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Teaser 2 -->
+                    <div class="cinema-teaser-card play-video-trigger" data-film-id="sessiz-ciglik" data-youtube-id="LXb3EKWsInQ" data-initial-tab="article">
+                        <div class="teaser-thumb">
+                            <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Sessiz Çığlık">
+                            <div class="video-play-mini"><i class="fa-solid fa-book-open"></i></div>
+                        </div>
+                        <div class="teaser-info">
+                            <span class="teaser-meta"><i class="fa-regular fa-clock"></i> 18 Dk • <span data-i18n="cinema_badge_doc">Belgesel</span></span>
+                            <h4 class="teaser-title" data-i18n="cinema_doc2_title">Sessiz Çığlık: Doğanın Hafızası</h4>
+                            <p class="teaser-desc" data-i18n="cinema_doc2_desc">Biyoçeşitlilik ve iklim krizine tanıklık eden, nefes kesici drone çekimleriyle zenginleştirilmiş çevre belgeseli.</p>
+                            <span style="font-size: 0.82rem; color: var(--color-primary); font-weight: 600; margin-top: 6px; display: inline-flex; align-items: center; gap: 4px;">
+                                <i class="fa-solid fa-book-open"></i> Yazıyı & Künyeyi Oku →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call To Action Center Button -->
+                <div class="text-center scroll-reveal" style="margin-top: 20px;">
+                    <a href="pages/portfoy.html" class="btn btn-primary" data-i18n="cinema_cta_btn" style="padding: 14px 36px; font-size: 1.05rem;">
+                        Tüm Yapımları & Belgeselleri Keşfedin <i class="fa-solid fa-film" style="margin-left: 10px;"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase Preview -->
+        <section id="portfolio-overview" class="portfolio-section sec-padding dark-bg">
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle primary-color" data-i18n="port_subtitle">Sinematik Portföy</span>
+                    <h2 class="section-title" data-i18n="port_title">Kısa Film & Belgesel Yapımlarımız</h2>
+                    <div class="title-line primary-line"></div>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div class="portfolio-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tümü</button>
+                    <button class="filter-btn" data-filter="kisa-film" data-i18n="filter_kisa_film">Kısa Film</button>
+                    <button class="filter-btn" data-filter="belgesel" data-i18n="filter_belgesel">Belgesel</button>
+                </div>
+                
+                <!-- Portfolio Grid (Showcase on Home) -->
+                <div class="portfolio-grid grid-3 scroll-reveal">
+                    <!-- Production 1 (Short Film) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="kokler-ve-golgeler" data-category="kisa-film">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="kokler-ve-golgeler" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="Kökler ve Gölgeler">
+                                <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_film">Kısa Film</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p7_title">Kökler ve Gölgeler - Kısa Film</h3>
+                                <p class="port-card-desc">Modern hayat ile geleneksel kökler arasında sıkışan bir ustanın içsel yolculuğunu anlatan ödüllü kısa filmimiz.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 2 (Documentary Series) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="anadolunun-zanaatkarlari" data-category="belgesel">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="anadolunun-zanaatkarlari" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 26 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Anadolu'nun Zanaatkarları">
+                                <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_doc">Belgesel</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p8_title">Anadolu'nun Zanaatkarları - Belgesel Serisi</h3>
+                                <p class="port-card-desc">Kaybolmaya yüz tutmuş kadim el sanatlarını ve ustalarını mercek altına alan 4 bölümlük belgesel serimiz.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Production 3 (Nature Documentary) -->
+                    <div class="portfolio-item show" data-type="video" data-film-id="sessiz-ciglik" data-category="belgesel">
+                        <div class="portfolio-card-wrap play-video-trigger" data-film-id="sessiz-ciglik" data-initial-tab="article">
+                            <div class="portfolio-img-wrapper">
+                                <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
+                                <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 18 Dk</span>
+                                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Sessiz Çığlık">
+                                <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
+                                    <i class="fa-solid fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="portfolio-card-body">
+                                <div class="port-card-meta">
+                                    <span data-i18n="cinema_badge_doc">Belgesel</span> • <span>2025</span>
+                                </div>
+                                <h3 class="port-card-title" data-i18n="port_p9_title">Sessiz Çığlık - Çevre Belgeseli</h3>
+                                <p class="port-card-desc">Biyoçeşitlilik ve iklim krizine tanıklık eden, nefes kesici 4K drone çekimleriyle zenginleştirilmiş çevre belgeseli.</p>
+                                <button class="port-read-more-btn" type="button">
+                                    <span data-i18n="port_read_more">Devamı İçin Tıklayın</span> <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <a href="pages/portfoy.html" class="btn btn-primary" data-i18n="port_btn_all">Tüm Projeleri İncele <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section Call-To-Action -->
+        <section id="contact-overview" class="contact-section sec-padding grid-mesh">
+            <div class="ambient-glow glow-3"></div>
+            <div class="container">
+                <div class="sec-title text-center scroll-reveal">
+                    <span class="section-subtitle" data-i18n="contact_subtitle">İletişime Geçin</span>
+                    <h2 class="section-title" data-i18n="contact_title">Bizimle İletişim Kurun</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="contact-grid grid-2">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper scroll-reveal left">
+                        <h3 data-i18n="contact_form_heading">Projenizi Konuşalım</h3>
+                        <p data-i18n="contact_form_desc">Hizmetlerimiz hakkında daha fazla bilgi almak veya iş birliği yapmak için formu doldurabilirsiniz. Ekiplerimiz size en kısa sürede dönüş sağlayacaktır.</p>
+                        
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" data-i18n="form_name">Adınız Soyadınız *</label>
+                                <input type="text" id="name" name="name" required placeholder="Adınız ve Soyadınız">
+                                <span class="error-msg" id="nameError" data-i18n="form_error_name">Lütfen adınızı girin.</span>
+                            </div>
+                            
+                            <div class="form-row grid-2">
+                                <div class="form-group">
+                                    <label for="email" data-i18n="form_email">E-posta Adresiniz *</label>
+                                    <input type="email" id="email" name="email" required placeholder="ornek@alanadi.com">
+                                    <span class="error-msg" id="emailError" data-i18n="form_error_email">Geçerli bir e-posta adresi girin.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" data-i18n="form_phone">Telefon Numaranız</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="0555 555 55 55">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interest" data-i18n="form_interest">İlgilendiğiniz Hizmet Alanı *</label>
+                                <select id="interest" name="interest" required>
+                                    <option value="" disabled selected data-i18n="form_select_opt">Hizmet Seçiniz</option>
+                                    <option value="Danışmanlık" data-i18n="form_opt_cons">İNKA Danışmanlık (Strateji, IK, Finans, Eğitim)</option>
+                                    <option value="Medya" data-i18n="form_opt_med">İNKA Medya (Video, Sosyal Medya, Reklam, Marka)</option>
+                                    <option value="Ortak Proje" data-i18n="form_opt_both">Her İkisi / Entegre Proje</option>
+                                </select>
+                                <span class="error-msg" id="interestError" data-i18n="form_error_interest">Lütfen bir hizmet seçin.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" data-i18n="form_msg">Mesajınız *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Projeniz veya sorunuz hakkında detaylar..."></textarea>
+                                <span class="error-msg" id="messageError" data-i18n="form_error_msg">Lütfen mesajınızı yazın.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                                <span class="btn-text" data-i18n="form_submit">Mesaj Gönder</span>
+                                <span class="btn-spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info & Map -->
+                    <div class="contact-info-wrapper scroll-reveal right">
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <i class="fa-solid fa-location-dot info-icon"></i>
+                                <div>
+                                    <h4 data-i18n="info_address_title">Ofis Adresi</h4>
+                                    <p>Maslak Mahallesi, Büyükdere Caddesi, No:243, Spine Tower, Sarıyer / İstanbul</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <i class="fa-solid fa-phone info-icon"></i>
+                                <div>
+                                    <h4 data-i18n="info_phone_title">Telefon & E-posta</h4>
+                                    <p>+90 (212) 555 4652<br>info@inkadanismanlikmedya.com</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <i class="fa-brands fa-whatsapp info-icon text-green"></i>
+                                <div>
+                                    <h4>WhatsApp Destek</h4>
+                                    <p><a href="https://wa.me/905555555555" target="_blank" class="whatsapp-link">+90 (555) 555 5555 <i class="fa-solid fa-up-right-from-square"></i></a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="map-wrapper">
+                            <div id="map" class="map-container"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid grid-4">
+            <div class="footer-about">
+                <a href="index.html" class="footer-logo">
+                    <img src="./images/inka-logo-transparent.png" alt="İNKA Logo">
+                    <span>İNKA</span>
+                </a>
+                <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-i18n="footer_links_title">Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                    <li><a href="pages/hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
+                    <li><a href="pages/danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
+                    <li><a href="pages/medya.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="./insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="pages/portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
+                    <li><a href="pages/iletisim.html" data-i18n="nav_contact">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-services">
+                <h4 data-i18n="footer_serv_title">Hizmetlerimiz</h4>
+                <ul>
+                    <li data-i18n="cons_serv1_title">Kurumsal Strateji ve Yönetim</li>
+                    <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
+                    <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
+                    <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
+                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_news_title">E-Bülten Üyeliği</h4>
+                <p data-i18n="footer_news_desc">Gelişmelerden ve sektör analizlerinden haberdar olmak için e-bültenimize kaydolun.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail">
+                    <button type="submit" aria-label="Kaydol"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; 2026 İNKA Danışmanlık & Medya. <span data-i18n="footer_rights">Tüm Hakları Saklıdır.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Portfolio Details Modal Lightbox (Images) -->
+    <div id="portfolioModal" class="portfolio-modal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content-wrapper">
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Project Image">
+            </div>
+            <div class="modal-info-container">
+                <span class="modal-cat" id="modalCat">Kategori</span>
+                <h3 id="modalTitle">Proje Başlığı</h3>
+                <p id="modalDesc">Proje açıklaması detayları burada yer alacaktır. İşletmenizin verimliliğini artırmaya yönelik yaptığımız çalışmalar.</p>
+                <a href="pages/iletisim.html" class="btn btn-primary" id="modalActionBtn" data-i18n="modal_btn">Detaylı Bilgi Al</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- YouTube Video Lightbox & Film Dossier Modal (Cinema & Documentaries) -->
+    <div id="videoLightboxModal" class="video-lightbox-modal">
+        <div class="video-modal-backdrop"></div>
+        <div class="video-modal-dialog">
+            <button class="video-modal-close-btn" id="videoLightboxClose" aria-label="Kapat">&times;</button>
+            <div class="video-modal-scrollable">
+                <!-- Video Player Container -->
+                <div class="video-iframe-responsive">
+                    <iframe id="videoLightboxIframe" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                
+                <!-- Film Header & Metadata -->
+                <div class="video-modal-meta">
+                    <div class="video-modal-top-tags">
+                        <span class="video-modal-cat" id="videoLightboxCat">Kısa Film</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxDuration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxYear"><i class="fa-regular fa-calendar"></i> 2025</span>
+                        <span class="video-modal-meta-pill" id="videoLightboxGenre"><i class="fa-solid fa-masks-theater"></i> Drama</span>
+                    </div>
+                    <h3 class="video-modal-title" id="videoLightboxTitle">Yapım Başlığı</h3>
+                    <p class="video-modal-subtitle" id="videoLightboxSubtitle">Yapım Alt Başlığı</p>
+                    <p class="video-modal-desc" id="videoLightboxDesc">Yapım özet bilgisi.</p>
+                </div>
+
+                <!-- Dossier Navigation Tabs -->
+                <div class="dossier-nav-wrapper">
+                    <div class="dossier-tab-nav">
+                        <button class="dossier-tab active" data-tab="article">
+                            <i class="fa-solid fa-book-open"></i> <span data-i18n="tab_article">Film Yazısı & Hikaye</span>
+                        </button>
+                        <button class="dossier-tab" data-tab="credits">
+                            <i class="fa-solid fa-clapperboard"></i> <span data-i18n="tab_credits">Künye & Ekip</span>
+                        </button>
+                        <button class="dossier-tab" data-tab="awards">
+                            <i class="fa-solid fa-trophy"></i> <span data-i18n="tab_awards">Festivaller & Ödüller</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dossier Tab Content Panes -->
+                <div class="dossier-body">
+                    <!-- Pane 1: Full Article & Story -->
+                    <div class="dossier-pane active" id="dossierPane_article">
+                        <div class="dossier-article-wrapper" id="dossierArticleContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+
+                    <!-- Pane 2: Credits & Production Team -->
+                    <div class="dossier-pane" id="dossierPane_credits">
+                        <div id="dossierCreditsContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+
+                    <!-- Pane 3: Festivals & Awards -->
+                    <div class="dossier-pane" id="dossierPane_awards">
+                        <div id="dossierAwardsContent">
+                            <!-- Injected dynamically from filmsDatabase -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Side Quick Contact & Social Dock -->
+    <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
+        </a>
+        <!-- Mail -->
+        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
+        </a>
+        <!-- Phone -->
+        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
+            <i class="fa-solid fa-phone"></i>
+            <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
+        </a>
+        <!-- Instagram -->
+        <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-insta" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+            <span class="dock-tooltip" data-i18n="dock_insta">Instagram (@inkagrup)</span>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <span class="dock-tooltip" data-i18n="dock_linkedin">LinkedIn Sayfamız</span>
+        </a>
+        <!-- YouTube -->
+        <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-yt" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+            <span class="dock-tooltip" data-i18n="dock_yt">YouTube Kanalımız</span>
+        </a>
+    </aside>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Leaflet.js Map JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Translations & Main JS Application -->
+    <script src="js/translations.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
