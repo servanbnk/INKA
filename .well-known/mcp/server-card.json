@@ -1,0 +1,50 @@
+{
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "inka-danismanlik-mcp",
+    "title": "İNKA Danışmanlık & Medya",
+    "version": "1.0.0",
+    "description": "Kurumsal danışmanlık, yazılım, yapay zekâ, medya prodüksiyonu ve inşaat hizmetleri sunan İNKA Danışmanlık'ın herkese açık bilgi ve iletişim kartı."
+  },
+  "name": "inka-danismanlik-mcp",
+  "version": "1.0.0",
+  "description": "İNKA Danışmanlık & Medya MCP Server Card (SEP-1649) — hizmet bilgileri, iletişim, konum ve teklif talebi araçları.",
+  "endpoint": "https://xn--inkadanmanlk-74be99d.com/.well-known/mcp/server-card.json",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://xn--inkadanmanlk-74be99d.com/llms.txt"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_inka_services",
+      "description": "İNKA Danışmanlık, Yazılım, Medya ve İnşaat hizmet alanlarını listeler."
+    },
+    {
+      "name": "get_inka_contact",
+      "description": "İNKA ofis adresi, telefon numaraları, e-posta, çalışma saatleri ve Google Maps konum bilgisini döndürür."
+    },
+    {
+      "name": "request_inka_quote",
+      "description": "Proje teklifi için iletişim formunu doldurur veya doğrudan WhatsApp/e-posta özetini oluşturur."
+    }
+  ],
+  "documentation": "https://xn--inkadanmanlk-74be99d.com/llms.txt",
+  "homepage": "https://xn--inkadanmanlk-74be99d.com/",
+  "contact": {
+    "email": "servan.benek123@gmail.com",
+    "telephone": "+90-551-242-21-48",
+    "maps": "https://www.google.com/maps/place/%C4%B0NKA+DANI%C5%9EMANLIK+%26+MEDYA+%26+%C4%B0N%C5%9EAAT/@39.0941736,31.2546923,7z/data=!4m10!1m2!2m1!1zacyHbmthIGRhbsSxxZ9tYW5sxLFr!3m6!1s0x15347143289e14b1:0xde77b9532eaead68!8m2!3d37.1776581!4d38.7992231!15sChVpzIdua2EgZGFuxLHFn21hbmzEsWuSARBjb3Jwb3JhdGVfb2ZmaWNl4AEA!16s%2Fg%2F11p1xlv977?hl=tr"
+  }
+}

@@ -1,0 +1,41 @@
+# İNKA Danışmanlık & Medya
+
+> Kurumsal yönetim danışmanlığı, yazılım mühendisliği, yapay zekâ çözümleri, sinematik medya prodüksiyonu ve inşaat alanlarında uçtan uca entegre profesyonel hizmetler sunan Türkiye merkezli çözüm ortağı.
+
+- **Web Sitesi:** https://xn--inkadanmanlk-74be99d.com/
+- **İnşaat Subdomain:** https://insaat.xn--inkadanmanlk-74be99d.com/
+- **Konum:** Refahiye, Necmettin Cevheri Bulvarı 26, Haliliye / Şanlıurfa, 63300, Türkiye
+- **Google Maps:** https://www.google.com/maps/place/%C4%B0NKA+DANI%C5%9EMANLIK+%26+MEDYA+%26+%C4%B0N%C5%9EAAT/@39.0941736,31.2546923,7z/data=!4m10!1m2!2m1!1zacyHbmthIGRhbsSxxZ9tYW5sxLFr!3m6!1s0x15347143289e14b1:0xde77b9532eaead68!8m2!3d37.1776581!4d38.7992231!15sChVpzIdua2EgZGFuxLHFn21hbmzEsWuSARBjb3Jwb3JhdGVfb2ZmaWNl4AEA!16s%2Fg%2F11p1xlv977?hl=tr
+- **Koordinatlar:** 37.1776581, 38.7992231
+- **Telefon (Danışmanlık & Genel):** +90 551 242 21 48 (Sidar Benek)
+- **Telefon (Yazılım & Teknik):** +90 546 782 92 55 (Muhammet Servan Benek)
+- **Telefon (İnka İnşaat):** +90 553 617 25 73 (Serhat Benek)
+- **E-posta:** servan.benek123@gmail.com
+- **Çalışma Saatleri:** Pazartesi - Cumartesi, 09:00 - 18:00 (Europe/Istanbul)
+
+## Ana Sayfalar
+
+- [Ana Sayfa](https://xn--inkadanmanlk-74be99d.com/): İNKA Danışmanlık & Medya ana giriş sayfası
+- [Markdown Sürümü](https://xn--inkadanmanlk-74be99d.com/index.md): Yapay zekâ ajanları için optimize edilmiş sade Markdown özeti
+- [Hakkımızda](https://xn--inkadanmanlk-74be99d.com/pages/hakkimizda.html): Şirket profili, vizyon, misyon ve değerler
+- [Portföy](https://xn--inkadanmanlk-74be99d.com/pages/portfoy.html): Tamamlanan yazılım, medya ve danışmanlık projeleri
+- [İletişim](https://xn--inkadanmanlk-74be99d.com/pages/iletisim.html): Adres, telefon, WhatsApp, harita ve ücretsiz teklif formu
+- [Blog](https://xn--inkadanmanlk-74be99d.com/blog/): Yapay zekâ, yazılım, SEO ve sosyal medya analizleri
+
+## Hizmet Alanları
+
+- [Kurumsal Danışmanlık](https://xn--inkadanmanlk-74be99d.com/pages/danismanlik.html): Stratejik yönetim, organizasyonel mimari, İK sistemleri ve fizibilite raporları
+- [Yazılım & Yapay Zekâ](https://xn--inkadanmanlk-74be99d.com/yazilim/): Web yazılım, web tasarım, mobil uygulama, e-ticaret ve AI otomasyonları
+- [Medya & Prodüksiyon](https://xn--inkadanmanlk-74be99d.com/medya/): Video prodüksiyon, reklam filmi, 4K drone çekimi, fotoğraf çekimi ve sosyal medya yönetimi
+- [İnka İnşaat](https://insaat.xn--inkadanmanlk-74be99d.com/): Konut, villa, ticari ve endüstriyel yapılar, iç mimari, restorasyon ve yalıtım
+
+## Yasal & Politika
+
+- [Gizlilik Politikası ve KVKK](https://xn--inkadanmanlk-74be99d.com/pages/gizlilik-politikasi.html): Kişisel verilerin korunması ve gizlilik ilkeleri
+- [Kullanım Koşulları](https://xn--inkadanmanlk-74be99d.com/pages/kullanim-kosullari.html): Web sitesi kullanım şartları ve yasal uyarı
+
+## Ajan / MCP Kaynakları
+
+- [MCP Server Card](https://xn--inkadanmanlk-74be99d.com/.well-known/mcp/server-card.json): SEP-1649 uyumlu MCP sunucu kartı
+- [Sitemap](https://xn--inkadanmanlk-74be99d.com/sitemap.xml): XML site haritası
+- [Robots & Content Signals](https://xn--inkadanmanlk-74be99d.com/robots.txt): Tarama ve içerik kullanım politikası

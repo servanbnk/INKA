@@ -1,0 +1,18 @@
+# Gizli hesaplama paneli — arama motorlarına kapalı, uygulama dosyası yalnızca girişten sonra
+Options -Indexes
+DirectoryIndex index.php
+
+# _app.html doğrudan açılamaz; yalnızca index.php girişten sonra gösterir
+<FilesMatch "^(_app\.html|.*\.md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow, noarchive"
+    Header set Referrer-Policy "no-referrer"
+</IfModule>

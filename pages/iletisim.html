@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -6,13 +6,19 @@
     <title>İletişim | İNKA Danışmanlık & Medya</title>
     
     <!-- Meta Tags for SEO -->
-    <meta name="description" content="İNKA Danışmanlık & Medya ile iletişime geçin. Maslak Spine Tower ofis adresimiz, telefon, e-posta, WhatsApp ve online proje başvuru formu.">
-    <meta name="keywords" content="iletişim, inka iletişim, spine tower maslak, danışmanlık teklif, medya prodüksiyon teklif, inka adres">
+    <meta name="description" content="İNKA Danışmanlık & Medya ile Şanlıurfa Haliliye'deki ofis adresimizden, telefon, e-posta, WhatsApp veya online proje başvuru formu üzerinden iletişime geçin.">
+    <meta name="keywords" content="iletişim, inka iletişim, Şanlıurfa Haliliye, danışmanlık teklif, medya prodüksiyon teklif, inka adres">
     <meta name="author" content="İNKA">
     <meta name="robots" content="index, follow">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="../images/inka-logo-transparent.png">
+    <!-- Favicon & Touch Icons (Google SERP & Modern Browsers) -->
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,28 +26,27 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     
-    <!-- Leaflet.js Map CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     
     <!-- Main CSS -->
-    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/styles.css?v=20261220">
 </head>
 <body data-page="iletisim">
 
     <!-- ===== Full-Page Logo Background Watermark ===== -->
     <div class="body-logo-watermark" aria-hidden="true">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-main">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-secondary">
     </div>
 
     <!-- Header / Navigation -->
     <header class="main-header">
         <div class="container header-container">
             <a href="../index.html" class="logo-area">
-                <img src="../images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
-                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+                <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-divider" aria-hidden="true"></span><span class="logo-tagline">DANIŞMANLIK & MEDYA</span>
             </a>
             
             <!-- Mobile Menu Toggle -->
@@ -56,8 +61,10 @@
                     <li><a href="../index.html" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" class="nav-link" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" class="nav-link" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" class="nav-link" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" class="nav-link" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" class="nav-link active" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -73,9 +80,16 @@
     <main>
         
         <!-- Contact Section -->
-        <section id="contact" class="contact-section sec-padding grid-mesh" style="padding-top: calc(var(--header-height) + 60px);">
+        <section id="contact" class="contact-section sec-padding grid-mesh" style="padding-top: calc(var(--header-height) + 40px);">
             <div class="ambient-glow glow-3"></div>
             <div class="container">
+                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                    <ol class="breadcrumb-list">
+                        <li class="breadcrumb-item"><a href="../index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+                        <li class="breadcrumb-separator">/</li>
+                        <li class="breadcrumb-item active" aria-current="page">İletişim</li>
+                    </ol>
+                </nav>
                 <div class="sec-title text-center scroll-reveal">
                     <span class="section-subtitle" data-i18n="contact_subtitle">İletişime Geçin</span>
                     <h1 class="section-title" data-i18n="contact_title">Bizimle İletişim Kurun</h1>
@@ -111,9 +125,10 @@
                                 <label for="interest" data-i18n="form_interest">İlgilendiğiniz Hizmet Alanı *</label>
                                 <select id="interest" name="interest" required>
                                     <option value="" disabled selected data-i18n="form_select_opt">Hizmet Seçiniz</option>
-                                    <option value="Danışmanlık" data-i18n="form_opt_cons">İNKA Danışmanlık (Strateji, IK, Finans, Eğitim)</option>
-                                    <option value="Medya" data-i18n="form_opt_med">İNKA Medya (Video, Sosyal Medya, Reklam, Marka)</option>
-                                    <option value="Ortak Proje" data-i18n="form_opt_both">Her İkisi / Entegre Proje</option>
+                                    <option value="Yazılım ve Yapay Zekâ">İNKA Yazılım & Yapay Zekâ (Web, Mobil, E-Ticaret, AI)</option>
+                                    <option value="Medya">İNKA Medya (Video, Sosyal Medya, Drone, Tanıtım Filmi)</option>
+                                    <option value="Danışmanlık">İNKA Danışmanlık (Strateji, İK, Fizibilite Raporları)</option>
+                                    <option value="Ortak Proje">Tüm Alanlar / Entegre Kurumsal Dönüşüm</option>
                                 </select>
                                 <span class="error-msg" id="interestError" data-i18n="form_error_interest">Lütfen bir hizmet seçin.</span>
                             </div>
@@ -139,23 +154,41 @@
                                 <i class="fa-solid fa-location-dot info-icon"></i>
                                 <div>
                                     <h4 data-i18n="info_address_title">Ofis Adresi</h4>
-                                    <p>Maslak Mahallesi, Büyükdere Caddesi, No:243, Spine Tower, Sarıyer / İstanbul</p>
+                                    <p>Refahiye, Necmettin Cevheri Bulvarı 26, Haliliye / Şanlıurfa, 63300</p>
+                                    <a href="https://www.google.com/maps/place/%C4%B0NKA+DANI%C5%9EMANLIK+%26+MEDYA+%26+%C4%B0N%C5%9EAAT/@39.0941736,31.2546923,7z/data=!4m10!1m2!2m1!1zacyHbmthIGRhbsSxxZ9tYW5sxLFr!3m6!1s0x15347143289e14b1:0xde77b9532eaead68!8m2!3d37.1776581!4d38.7992231!15sChVpzIdua2EgZGFuxLHFn21hbmzEsWuSARBjb3Jwb3JhdGVfb2ZmaWNl4AEA!16s%2Fg%2F11p1xlv977?hl=tr&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="contact-meta-link" style="margin-top:6px;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-map-location-dot"></i> Google Haritalar'da Aç <i class="fa-solid fa-up-right-from-square" style="font-size:0.72rem;"></i></a>
                                 </div>
                             </div>
-                            <!-- Card 2 -->
+                            <!-- Sidar Benek -->
                             <div class="info-card">
-                                <i class="fa-solid fa-phone info-icon"></i>
+                                <i class="fa-solid fa-user-tie info-icon"></i>
                                 <div>
-                                    <h4 data-i18n="info_phone_title">Telefon & E-posta</h4>
-                                    <p>+90 (212) 555 4652<br>info@inkadanismanlikmedya.com</p>
+                                    <h4>Sidar Benek</h4>
+                                    <div class="contact-meta-row">
+                                        <a href="tel:+905512422148" class="contact-meta-link"><i class="fa-solid fa-phone"></i> +90 551 242 21 48</a>
+                                        <a href="https://wa.me/905512422148" target="_blank" rel="noopener noreferrer" class="contact-meta-link whatsapp-link"><i class="fa-brands fa-whatsapp"></i> +90 551 242 21 48 <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem;"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Muhammet Servan Benek (Yazılım Mühendisi) -->
+                            <div class="info-card">
+                                <i class="fa-solid fa-laptop-code info-icon"></i>
+                                <div>
+                                    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 2px;">
+                                        <h4 style="margin-bottom: 0;">Muhammet Servan Benek</h4>
+                                        <span class="contact-role-badge"><i class="fa-solid fa-code"></i> <span data-i18n="role_software_engineer">Yazılım Mühendisi</span></span>
+                                    </div>
+                                    <div class="contact-meta-row">
+                                        <a href="tel:+905467829255" class="contact-meta-link"><i class="fa-solid fa-phone"></i> +90 546 782 92 55</a>
+                                        <a href="mailto:servan.benek123@gmail.com" class="contact-meta-link"><i class="fa-solid fa-envelope"></i> servan.benek123@gmail.com</a>
+                                    </div>
                                 </div>
                             </div>
                             <!-- Card 3 -->
                             <div class="info-card">
                                 <i class="fa-brands fa-whatsapp info-icon text-green"></i>
                                 <div>
-                                    <h4>WhatsApp Destek</h4>
-                                    <p><a href="https://wa.me/905555555555" target="_blank" class="whatsapp-link">+90 (555) 555 5555 <i class="fa-solid fa-up-right-from-square"></i></a></p>
+                                    <h4 data-i18n="quick_whatsapp_title">Hızlı WhatsApp Hattı</h4>
+                                    <p><a href="https://wa.me/905512422148" target="_blank" rel="noopener noreferrer" class="whatsapp-link">+90 551 242 21 48 <i class="fa-solid fa-up-right-from-square"></i></a></p>
                                 </div>
                             </div>
                         </div>
@@ -176,8 +209,7 @@
         <div class="container footer-grid grid-4">
             <div class="footer-about">
                 <a href="../index.html" class="footer-logo">
-                    <img src="../images/inka-logo-transparent.png" alt="İNKA Logo">
-                    <span>İNKA</span>
+                    <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo">
                 </a>
                 <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
                 <div class="social-links">
@@ -194,8 +226,10 @@
                     <li><a href="../index.html" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -208,7 +242,7 @@
                     <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
                     <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
                     <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
-                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                    <li data-i18n="med_serv4_title">Marka Kimliği Tasarımı</li>
                 </ul>
             </div>
             
@@ -232,17 +266,17 @@
     <!-- Floating Side Quick Contact & Social Dock -->
     <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
         <!-- WhatsApp -->
-        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
+        <a href="https://wa.me/905512422148?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
             <i class="fa-brands fa-whatsapp"></i>
             <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
         </a>
         <!-- Mail -->
-        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
+        <a href="mailto:servan.benek123@gmail.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
             <i class="fa-solid fa-envelope"></i>
             <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
         </a>
         <!-- Phone -->
-        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
+        <a href="tel:+905512422148" class="dock-btn dock-phone" aria-label="Telefon">
             <i class="fa-solid fa-phone"></i>
             <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
         </a>
@@ -266,11 +300,10 @@
     <!-- Toast Notification Container -->
     <div class="toast-container" id="toastContainer"></div>
 
-    <!-- Leaflet.js Map JS -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     
     <!-- Translations & Main JS Application -->
-    <script src="../js/translations.js"></script>
-    <script src="../js/app.js"></script>
+    <script src="../js/translations.js?v=20261220b"></script>
+    <script src="../js/app.js?v=20261220b"></script>
+    <script src="../js/i18n-auto.js?v=20261220b" defer></script>
 </body>
 </html>

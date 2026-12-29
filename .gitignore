@@ -6,6 +6,7 @@ Desktop.ini
 # Editor/IDE files
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 *~
@@ -30,3 +31,6 @@ yarn-error.log*
 .tmp/
 tmp/
 *.tmp
+
+# Large test video files (exceeds GitHub 100 MB limit)
+marketing/testler/

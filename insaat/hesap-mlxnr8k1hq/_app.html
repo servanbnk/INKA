@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Hesaplama Paneli | İnka İnşaat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="panel.css?v=1">
+</head>
+<body>
+    <header class="p-header">
+        <div class="p-header-inner">
+            <div class="p-brand">
+                <img src="../images/inka-logo-navy-sm.webp?v=20261220" alt="İnka İnşaat">
+                <span>Hesaplama Paneli</span>
+            </div>
+            <div class="p-header-actions">
+                <a href="?sifre=1" class="p-link"><i class="fa-solid fa-key"></i> <span>Şifre</span></a>
+                <a href="?cikis=1" class="p-link"><i class="fa-solid fa-right-from-bracket"></i> <span>Çıkış</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="p-layout">
+        <nav class="p-tabs" id="tabs" aria-label="Hesaplamalar"></nav>
+        <main class="p-main" id="main"></main>
+    </div>
+
+    <div class="p-toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Yazdırma / PDF görünümü -->
+    <section class="print-only" id="printView"></section>
+
+    <script src="panel.js?v=1"></script>
+</body>
+</html>

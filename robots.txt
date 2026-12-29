@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
-Sitemap: https://www.inkadanismanlikmedya.com/sitemap.xml
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://xn--inkadanmanlk-74be99d.com/sitemap.xml
+Llms-Txt: https://xn--inkadanmanlk-74be99d.com/llms.txt

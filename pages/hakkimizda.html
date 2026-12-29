@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -6,42 +6,70 @@
     <title>Hakkımızda | İNKA Danışmanlık & Medya</title>
     
     <!-- Meta Tags for SEO -->
-    <meta name="description" content="İNKA Danışmanlık & Medya hakkında detaylı bilgi, misyonumuz, vizyonumuz ve kurumsal değerlerimiz. Fikirleri değere, hikayeleri başarıya dönüştürüyoruz.">
-    <meta name="keywords" content="hakkımızda, inka danışmanlık, inka medya, misyon, vizyon, kurumsal değerler, sektör deneyimi">
-    <meta name="author" content="İNKA">
+    <meta name="description" content="İNKA Danışmanlık & Medya; yazılım geliştirme, yapay zekâ, video prodüksiyon, dijital pazarlama ve kurumsal strateji alanlarında faaliyet gösteren entegre çözüm ortağınızdır.">
+    <meta name="keywords" content="hakkımızda, inka danışmanlık, inka medya, yazılım geliştirme, yapay zeka, misyon, vizyon, kurumsal değerler">
+    <meta name="author" content="İnka Danışmanlık">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://xn--inkadanmanlk-74be99d.com/pages/hakkimizda.html">
     
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hakkımızda | İNKA Danışmanlık & Medya">
+    <meta property="og:description" content="Fikirleri değere, hikayeleri başarıya dönüştürüyoruz. Yazılım, medya, yapay zekâ ve danışmanlıkta entegre güç.">
+    <meta property="og:image" content="https://xn--inkadanmanlk-74be99d.com/images/inka-og-cover.jpg">
+
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="../images/inka-logo-transparent.png">
+    <!-- Favicon & Touch Icons (Google SERP & Modern Browsers) -->
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     
     <!-- Main CSS -->
-    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/styles.css?v=20261220">
+
+    <!-- Organization Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "İnka Danışmanlık",
+        "url": "https://xn--inkadanmanlk-74be99d.com/",
+        "logo": "https://xn--inkadanmanlk-74be99d.com/images/inka-logo-transparent.png",
+        "description": "Yazılım geliştirme, yapay zekâ, medya ve kurumsal danışmanlık çözümleri."
+      }
+    }
+    </script>
 </head>
 <body data-page="about">
 
     <!-- ===== Full-Page Logo Background Watermark ===== -->
     <div class="body-logo-watermark" aria-hidden="true">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-main" loading="lazy" decoding="async">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-secondary" loading="lazy" decoding="async">
     </div>
 
     <!-- Header / Navigation -->
     <header class="main-header">
         <div class="container header-container">
-            <a href="../index.html" class="logo-area">
-                <img src="../images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
-                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+            <a href="../index.html" class="logo-area" aria-label="Ana Sayfa">
+                <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-divider" aria-hidden="true"></span><span class="logo-tagline">DANIŞMANLIK & MEDYA</span>
             </a>
             
-            <!-- Mobile Menu Toggle -->
             <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -53,8 +81,10 @@
                     <li><a href="../index.html" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" class="nav-link active" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" class="nav-link" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" class="nav-link" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" class="nav-link" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" class="nav-link" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -70,10 +100,18 @@
     <main>
         
         <!-- About Us Section -->
-        <section id="about" class="about-section sec-padding grid-mesh" style="padding-top: calc(var(--header-height) + 60px);">
+        <section id="about" class="about-section sec-padding grid-mesh" style="padding-top: calc(var(--header-height) + 50px);">
             <div class="ambient-glow glow-1"></div>
             <div class="ambient-glow glow-2"></div>
             <div class="container">
+                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                    <ol class="breadcrumb-list">
+                        <li class="breadcrumb-item"><a href="../index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+                        <li class="breadcrumb-separator">/</li>
+                        <li class="breadcrumb-item active" aria-current="page">Hakkımızda</li>
+                    </ol>
+                </nav>
+
                 <div class="sec-title text-center scroll-reveal">
                     <span class="section-subtitle" data-i18n="about_subtitle">Biz Kimiz?</span>
                     <h1 class="section-title" data-i18n="about_title">İNKA Danışmanlık & Medya</h1>
@@ -83,22 +121,22 @@
                 <div class="about-grid grid-2">
                     <div class="about-text scroll-reveal left">
                         <h2 data-i18n="about_heading" style="font-size: 1.8rem; margin-bottom: 20px;">Fikirleri Değere, Hikayeleri Başarıya Dönüştürüyoruz</h2>
-                        <p data-i18n="about_text_1">İNKA, iki güçlü ayağıyla kurumlara uçtan uca destek sunan yenilikçi bir çözüm ortağıdır. Danışmanlık departmanımızla iş süreçlerinizi optimize ediyor, kurumsal yapınızı güçlendiriyor ve geleceğe yönelik stratejik hedeflerinizi tasarlıyoruz.</p>
-                        <p data-i18n="about_text_2">Medya departmanımız ile ise markanızın dijital dünyadaki yüzünü şekillendiriyoruz. Stratejik bakış açımızla kreatif vizyonumuzu birleştirerek, markanıza değer katan video prodüksiyonları, dijital kampanyalar ve kreatif tasarımlar üretiyoruz.</p>
+                        <p><strong>İnka Danışmanlık</strong>, yalnızca klasik danışmanlık hizmeti sunan bir firma değildir. Çağın gereksinimlerine hızla adapte olan çok disiplinli yapısıyla; <strong>Yazılım Geliştirme, Yapay Zekâ Çözümleri, Medya Hizmetleri, Dijital Pazarlama ve Kurumsal Danışmanlık</strong> alanlarında uçtan uca hizmet veren stratejik bir çözüm merkezidir.</p>
+                        <p>Danışmanlık departmanımızla iş süreçlerinizi analiz edip verimlilik ve büyüme haritalarınızı oluştururken, mühendislik ekibimizle modern yazılım ve yapay zekâ sistemleri inşa ediyoruz. Kreatif medya stüdyomuzla ise sinematik video prodüksiyonları, drone çekimleri ve etkileyici dijital kampanyalarla markanızı zirveye taşıyoruz.</p>
                         
                         <div class="about-features">
                             <div class="feat-item">
-                                <i class="fa-solid fa-shield-halved feat-icon"></i>
+                                <i class="fa-solid fa-layer-group feat-icon"></i>
                                 <div>
-                                    <h5 data-i18n="about_feat1_title">Güvenilir Çözüm Ortağı</h5>
-                                    <p data-i18n="about_feat1_desc">Tüm süreçlerde şeffaflık ve yüksek iş ahlakı ilkeleriyle çalışıyoruz.</p>
+                                    <h5>5 Temel Uzmanlık Alanı</h5>
+                                    <p>Yazılım, Yapay Zekâ, Medya, Pazarlama ve Yönetim Danışmanlığı tek çatı altında.</p>
                                 </div>
                             </div>
                             <div class="feat-item">
-                                <i class="fa-solid fa-lightbulb feat-icon"></i>
+                                <i class="fa-solid fa-chart-line feat-icon"></i>
                                 <div>
-                                    <h5 data-i18n="about_feat2_title">Kreatif ve Stratejik Uyum</h5>
-                                    <p data-i18n="about_feat2_desc">Veriye dayalı analizleri yaratıcı medya çözümleriyle harmanlıyoruz.</p>
+                                    <h5>Veri Odaklı ve Ölçümlenebilir Büyüme</h5>
+                                    <p>Analitik pazar araştırmaları ve somut yatırım getirisi (ROI) standartları.</p>
                                 </div>
                             </div>
                         </div>
@@ -106,7 +144,7 @@
                     
                     <div class="about-visual scroll-reveal right">
                         <div class="visual-stack">
-                            <img src="../images/inka.png" alt="İNKA Tanıtım Görseli" class="main-visual-img">
+                            <img src="../images/hero-bg.webp" alt="İNKA Danışmanlık Kurumsal Ofis ve İnovasyon" class="main-visual-img" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -115,17 +153,17 @@
                 <div class="mvv-grid grid-3 scroll-reveal" style="margin-top: 60px;">
                     <div class="mvv-card">
                         <div class="mvv-icon-wrapper"><i class="fa-solid fa-bullseye"></i></div>
-                        <h4 data-i18n="mvv_mission_title">Misyonumuz</h4>
+                        <h3 data-i18n="mvv_mission_title">Misyonumuz</h3>
                         <p data-i18n="mvv_mission_desc">Müşterilerimizin kurumsal kapasitelerini en üst düzeye çıkarırken, dijital dünyada güçlü ve akılda kalıcı bağlar kurmalarını sağlamak.</p>
                     </div>
                     <div class="mvv-card active">
                         <div class="mvv-icon-wrapper"><i class="fa-solid fa-eye"></i></div>
-                        <h4 data-i18n="mvv_vision_title">Vizyonumuz</h4>
-                        <p data-i18n="mvv_vision_desc">Stratejik danışmanlık ve dijital medyayı tek çatı altında birleştiren vizyonumuzla, ulusal ve uluslararası arenada lider markaların ilk tercihi olmak.</p>
+                        <h3 data-i18n="mvv_vision_title">Vizyonumuz</h3>
+                        <p data-i18n="mvv_vision_desc">Stratejik danışmanlık, ileri yazılım teknolojileri ve dijital medyayı tek çatı altında birleştiren vizyonumuzla, ulusal ve uluslararası arenada lider markaların ilk tercihi olmak.</p>
                     </div>
                     <div class="mvv-card">
                         <div class="mvv-icon-wrapper"><i class="fa-solid fa-handshake"></i></div>
-                        <h4 data-i18n="mvv_values_title">Değerlerimiz</h4>
+                        <h3 data-i18n="mvv_values_title">Değerlerimiz</h3>
                         <p data-i18n="mvv_values_desc">Yenilikçilik, kalite odaklılık, sürdürülebilirlik, dürüstlük ve müşteri memnuniyeti en temel yol göstericilerimizdir.</p>
                     </div>
                 </div>
@@ -139,15 +177,14 @@
         <div class="container footer-grid grid-4">
             <div class="footer-about">
                 <a href="../index.html" class="footer-logo">
-                    <img src="../images/inka-logo-transparent.png" alt="İNKA Logo">
-                    <span>İNKA</span>
+                    <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo" loading="lazy" decoding="async">
                 </a>
                 <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
                 <div class="social-links">
-                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
                 </div>
             </div>
             
@@ -157,8 +194,10 @@
                     <li><a href="../index.html" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -167,11 +206,11 @@
             <div class="footer-services">
                 <h4 data-i18n="footer_serv_title">Hizmetlerimiz</h4>
                 <ul>
-                    <li data-i18n="cons_serv1_title">Kurumsal Strateji ve Yönetim</li>
-                    <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
-                    <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
-                    <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
-                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                    <li><a href="../yazilim/index.html">Yazılım & Yapay Zekâ</a></li>
+                    <li><a href="../medya/video-produksiyon/index.html">Video Prodüksiyon & Reklam</a></li>
+                    <li><a href="../medya/sosyal-medya-yonetimi/index.html">Sosyal Medya Yönetimi</a></li>
+                    <li><a href="danismanlik.html">Kurumsal Strateji & İK</a></li>
+                    <li><a href="danismanlik.html">Fizibilite Raporları</a></li>
                 </ul>
             </div>
             
@@ -179,7 +218,7 @@
                 <h4 data-i18n="footer_news_title">E-Bülten Üyeliği</h4>
                 <p data-i18n="footer_news_desc">Gelişmelerden ve sektör analizlerinden haberdar olmak için e-bültenimize kaydolun.</p>
                 <form id="newsletterForm" class="newsletter-form">
-                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail">
+                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail" aria-label="E-posta">
                     <button type="submit" aria-label="Kaydol"><i class="fa-solid fa-paper-plane"></i></button>
                 </form>
             </div>
@@ -192,45 +231,9 @@
         </div>
     </footer>
 
-    <!-- Floating Side Quick Contact & Social Dock -->
-    <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
-        <!-- WhatsApp -->
-        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
-        </a>
-        <!-- Mail -->
-        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
-            <i class="fa-solid fa-envelope"></i>
-            <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
-        </a>
-        <!-- Phone -->
-        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
-            <i class="fa-solid fa-phone"></i>
-            <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
-        </a>
-        <!-- Instagram -->
-        <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-insta" aria-label="Instagram">
-            <i class="fa-brands fa-instagram"></i>
-            <span class="dock-tooltip" data-i18n="dock_insta">Instagram (@inkagrup)</span>
-        </a>
-        <!-- LinkedIn -->
-        <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-linkedin" aria-label="LinkedIn">
-            <i class="fa-brands fa-linkedin-in"></i>
-            <span class="dock-tooltip" data-i18n="dock_linkedin">LinkedIn Sayfamız</span>
-        </a>
-        <!-- YouTube -->
-        <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" class="dock-btn dock-yt" aria-label="YouTube">
-            <i class="fa-brands fa-youtube"></i>
-            <span class="dock-tooltip" data-i18n="dock_yt">YouTube Kanalımız</span>
-        </a>
-    </aside>
-
-    <!-- Toast Notification Container -->
-    <div class="toast-container" id="toastContainer"></div>
-
     <!-- Translations & Main JS Application -->
-    <script src="../js/translations.js"></script>
-    <script src="../js/app.js"></script>
+    <script src="../js/translations.js?v=20261220b"></script>
+    <script src="../js/app.js?v=20261220b"></script>
+    <script src="../js/i18n-auto.js?v=20261220b" defer></script>
 </body>
 </html>

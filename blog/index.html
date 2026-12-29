@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Sektörel Analizler | İNKA</title>
+    <!-- Favicon & Touch Icons (Google SERP & Modern Browsers) -->
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="../css/styles.css?v=20261220">
+</head>
+<body data-page="blog">
+    <div class="body-logo-watermark" aria-hidden="true">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-main" loading="lazy" decoding="async">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-secondary" loading="lazy" decoding="async">
+    </div>
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="../index.html" class="logo-area" aria-label="Ana Sayfa">
+                <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo" class="logo-icon">
+                <span class="logo-divider" aria-hidden="true"></span><span class="logo-tagline">DANIŞMANLIK & MEDYA</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu" aria-label="Ana Menü">
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="../pages/hakkimizda.html" class="nav-link">Hakkımızda</a></li>
+                    <li><a href="../pages/danismanlik.html" class="nav-link">Danışmanlık</a></li>
+                    <li><a href="../medya/index.html" class="nav-link">Medya</a></li>
+                    <li><a href="../yazilim/index.html" class="nav-link">Yazılım</a></li>
+                    <li><a href="index.html" class="nav-link active">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" class="nav-link" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../pages/portfoy.html" class="nav-link">Portföy</a></li>
+                    <li><a href="../pages/iletisim.html" class="nav-link">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <button id="langBtn" class="lang-btn" aria-label="Dil Değiştir">EN</button>
+            </div>
+        </div>
+    </header>
+
+<main>
+    <section class="service-header-hero grid-mesh">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <ol class="breadcrumb-list">
+                    <li class="breadcrumb-item"><a href="../index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+                    <li class="breadcrumb-separator">/</li>
+                    <li class="breadcrumb-item active" aria-current="page">Blog & Analizler</li>
+                </ol>
+            </nav>
+            <div class="sec-title text-center">
+                <span class="section-subtitle primary-color">Güncel İçgörüler</span>
+                <h1 class="section-title">İNKA Blog</h1>
+                <div class="title-line primary-line"></div>
+                <p class="sec-desc text-center" style="max-width: 800px; margin: 15px auto 0;">
+                    Yazılım, yapay zekâ, video prodüksiyon, dijital pazarlama ve kurumsal stratejiye dair en güncel trendler ve uzman rehberleri.
+                </p>
+            </div>
+
+            <div class="portfolio-filters" style="margin-top: 35px;">
+                <button class="filter-btn active">Tümü</button>
+                <button class="filter-btn">Medya</button>
+                <button class="filter-btn">Yazılım</button>
+                <button class="filter-btn">Dijital Pazarlama</button>
+                <button class="filter-btn">Teknoloji</button>
+            </div>
+
+            <div class="blog-grid" style="margin-top: 40px;">
+                <article class="blog-card">
+                    <div class="blog-thumb-wrap">
+                        <span class="blog-cat-badge">Medya</span>
+                        <img src="../images/blog/sosyal-medya-stratejileri.webp" alt="Sosyal Medya Stratejileri" loading="lazy" decoding="async">
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2026</span> • <span>5 dk okuma</span>
+                        </div>
+                        <h3 class="blog-title">Sosyal Medyada Marka Büyütmenin 5 Altın Kuralı</h3>
+                        <p class="blog-snippet">Algoritmik dinamikler, dikey video trendleri ve topluluk odaklı etkileşim stratejileriyle organik büyümeyi yakalayın.</p>
+                        <a href="medya/sosyal-medya-stratejileri/index.html" class="blog-link">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-thumb-wrap">
+                        <span class="blog-cat-badge">Yazılım</span>
+                        <img src="../images/blog/modern-web-teknolojileri.webp" alt="Modern Web Teknolojileri" loading="lazy" decoding="async">
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2026</span> • <span>7 dk okuma</span>
+                        </div>
+                        <h3 class="blog-title">Modern Web Teknolojileri ve Headless Mimariler</h3>
+                        <p class="blog-snippet">Kurumsal web sistemlerinde hız, SEO ve güvenlik standardı oluşturan modern frontend ve bulut altyapıları.</p>
+                        <a href="yazilim/modern-web-teknolojileri/index.html" class="blog-link">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-thumb-wrap">
+                        <span class="blog-cat-badge">Dijital Pazarlama</span>
+                        <img src="../images/blog/seo-ve-sem-rehberi.webp" alt="SEO ve SEM Rehberi" loading="lazy" decoding="async">
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2026</span> • <span>6 dk okuma</span>
+                        </div>
+                        <h3 class="blog-title">SEO ve SEM Rehberi: Organik ve Ücretli Büyüme</h3>
+                        <p class="blog-snippet">Google sıralamalarında ilk sayfaya yerleşmek ve reklam bütçesini en verimli şekilde dönüştürmek için kapsamlı rehber.</p>
+                        <a href="dijital-pazarlama/seo-ve-sem-rehberi/index.html" class="blog-link">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-thumb-wrap">
+                        <span class="blog-cat-badge">Teknoloji</span>
+                        <img src="../images/blog/is-dunyasinda-yapay-zeka.webp" alt="İş Dünyasında Yapay Zekâ" loading="lazy" decoding="async">
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2026</span> • <span>6 dk okuma</span>
+                        </div>
+                        <h3 class="blog-title">İş Dünyasında Yapay Zekâ ve Süreç Otomasyonu</h3>
+                        <p class="blog-snippet">Operasyonel maliyetleri düşüren ve karar destek sistemlerini güçlendiren kurumsal yapay zekâ entegrasyon yöntemleri.</p>
+                        <a href="teknoloji/is-dunyasinda-yapay-zeka/index.html" class="blog-link">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid grid-4">
+            <div class="footer-about">
+                <a href="../index.html" class="footer-logo">
+                    <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo" loading="lazy" decoding="async">
+                </a>
+                <p>İNKA Danışmanlık & Medya; kurumsal yönetim stratejileri, yazılım sistemleri, yapay zekâ çözümleri ve yaratıcı medya prodüksiyonlarıyla markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/company/inkagrup" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/inkagrup" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com/@inkagrup" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Hızlı Bağlantılar</h4>
+                <ul>
+                    <li><a href="../index.html">Ana Sayfa</a></li>
+                    <li><a href="../pages/hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="../pages/danismanlik.html">Danışmanlık</a></li>
+                    <li><a href="../medya/index.html">Medya</a></li>
+                    <li><a href="../yazilim/index.html">Yazılım</a></li>
+                    <li><a href="index.html">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" target="_blank" rel="noopener noreferrer">İnşaat</a></li>
+                    <li><a href="../pages/portfoy.html">Portföy</a></li>
+                    <li><a href="../pages/iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h4>Çözüm Alanlarımız</h4>
+                <ul>
+                    <li><a href="../yazilim/web-yazilim/index.html">Web Yazılım</a></li>
+                    <li><a href="../yazilim/mobil-uygulama/index.html">Mobil Uygulama</a></li>
+                    <li><a href="../medya/video-produksiyon/index.html">Video Prodüksiyon</a></li>
+                    <li><a href="../medya/sosyal-medya-yonetimi/index.html">Sosyal Medya</a></li>
+                    <li><a href="../pages/danismanlik.html">Kurumsal Strateji</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>E-Bülten Üyeliği</h4>
+                <p>Gelişmelerden ve analizlerden haberdar olmak için bültenimize kaydolun.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="E-posta adresiniz" required id="newsEmail" aria-label="E-posta">
+                    <button type="submit" aria-label="Kaydol"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; 2026 İNKA Danışmanlık & Medya. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/translations.js?v=20261220b"></script>
+    <script src="../js/app.js?v=20261220b"></script>
+    <script src="../js/i18n-auto.js?v=20261220b" defer></script>
+</body>
+</html>

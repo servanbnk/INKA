@@ -1,105 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/pages/hakkimizda.html</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/sosyal-medya-yonetimi/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/pages/danismanlik.html</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/video-produksiyon/</loc>
-        <lastmod>2026-07-08</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <loc>https://xn--inkadanmanlk-74be99d.com/pages/portfoy.html</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/reklam-filmi/</loc>
-        <lastmod>2026-07-08</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/drone-cekimi/</loc>
-        <lastmod>2026-07-08</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.inkadanismanlikmedya.com/medya/fotograf-cekimi/</loc>
-        <lastmod>2026-07-08</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.inkadanismanlikmedya.com/yazilim/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/pages/iletisim.html</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/yazilim/web-yazilim/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/yazilim/web-tasarim/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/sosyal-medya-yonetimi/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/yazilim/mobil-uygulama/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/video-produksiyon/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/yazilim/e-ticaret/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/reklam-filmi/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/blog/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/drone-cekimi/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/medya/fotograf-cekimi/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/yazilim/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/yazilim/web-yazilim/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/yazilim/web-tasarim/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/yazilim/mobil-uygulama/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/yazilim/e-ticaret/</loc>
+        <lastmod>2026-10-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://xn--inkadanmanlk-74be99d.com/blog/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/blog/medya/sosyal-medya-stratejileri/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/blog/medya/sosyal-medya-stratejileri/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/blog/yazilim/modern-web-teknolojileri/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/blog/yazilim/modern-web-teknolojileri/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/blog/dijital-pazarlama/seo-ve-sem-rehberi/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/blog/dijital-pazarlama/seo-ve-sem-rehberi/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.inkadanismanlikmedya.com/blog/teknoloji/is-dunyasinda-yapay-zeka/</loc>
-        <lastmod>2026-07-08</lastmod>
+        <loc>https://xn--inkadanmanlk-74be99d.com/blog/teknoloji/is-dunyasinda-yapay-zeka/</loc>
+        <lastmod>2026-10-06</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
+  <url>
+    <loc>https://xn--inkadanmanlk-74be99d.com/pages/gizlilik-politikasi.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://xn--inkadanmanlk-74be99d.com/pages/kullanim-kosullari.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

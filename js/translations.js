@@ -48,6 +48,71 @@ const translations = {
         mvv_values_title: "Değerlerimiz",
         mvv_values_desc: "Yenilikçilik, kalite odaklılık, sürdürülebilirlik, dürüstlük ve müşteri memnuniyeti en temel yol göstericilerimizdir.",
 
+        
+        // Software Division
+        nav_software: "Yazılım",
+        nav_blog: "Blog",
+        soft_subtitle: "Geleceğin Teknolojileri",
+        soft_title: "İNKA Yazılım & Yapay Zekâ",
+        soft_intro_p: "İş süreçlerinizi hızlandıran, ölçeklenebilir ve yüksek performanslı kurumsal yazılım çözümleri, mobil uygulamalar ve yapay zekâ otomasyonları geliştiriyoruz.",
+        soft_serv1_title: "Web Yazılım & Web Uygulamaları",
+        soft_serv1_desc: "Güvenli, modüler ve yüksek performanslı kurumsal web portalları, CRM ve ERP sistemleri.",
+        soft_serv2_title: "Mobil Uygulama Geliştirme",
+        soft_serv2_desc: "iOS ve Android platformları için kullanıcı dostu, akıcı ve güvenli yerel mobil uygulamalar.",
+        soft_serv3_title: "E-Ticaret ve Ödeme Sistemleri",
+        soft_serv3_desc: "Yüksek dönüşüm oranlı, güvenli ödeme altyapılı ve çok kanallı e-ticaret platformları.",
+        soft_serv4_title: "Yapay Zekâ ve Süreç Otomasyonu",
+        soft_serv4_desc: "Veri analitiği, yapay zekâ destekli karar destek sistemleri ve iş süreci otomasyonları.",
+        soft_btn_all: "Tüm Yazılım Çözümlerimiz",
+
+        // Why Inka & Process
+        why_subtitle: "Farkımız",
+        why_title: "Neden İNKA?",
+        why_feat1_title: "Entegre Güç: Yazılım, Medya ve Strateji",
+        why_feat1_desc: "Kurumunuzun tüm dijital, medya ve operasyonel ihtiyaçlarını tek çatı altında, birbirini besleyen uzmanlıkla yönetiyoruz.",
+        why_feat2_title: "Veri ve Sonuç Odaklılık",
+        why_feat2_desc: "Tüm kararlarımızı analitik verilere, pazar araştırmalarına ve somut yatırım getirisine (ROI) dayandırıyoruz.",
+        why_feat3_title: "Yüksek Teknoloji & Yapay Zekâ",
+        why_feat3_desc: "Modern yazılım mimarileri ve yapay zekâ otomasyonlarıyla işinizi geleceğin standartlarına taşıyoruz.",
+        why_feat4_title: "Ödüllü Kreatif Vizyon",
+        why_feat4_desc: "Sinema standartlarında video prodüksiyonu, drone çekimleri ve etkileyici görsel kimliklerle sesinizi yükseltiyoruz.",
+
+        proc_subtitle: "Adım Adım Başarı",
+        proc_title: "Çalışma Sürecimiz",
+        proc_step1_title: "1. Keşif & Analiz",
+        proc_step1_desc: "İşletmenizin mevcut dinamiklerini, hedeflerini ve pazar konumunu derinlemesine analiz ediyoruz.",
+        proc_step2_title: "2. Strateji & Mimari",
+        proc_step2_desc: "Hedefe en kestirme ve en sağlam şekilde ulaştıracak teknik, kreatif ve finansal yol haritasını tasarlıyoruz.",
+        proc_step3_title: "3. Üretim & Geliştirme",
+        proc_step3_desc: "Kodlamadan çekim setine, stratejiden lansman hazırlığına kadar titizlikle üretiyoruz.",
+        proc_step4_title: "4. Lansman & Büyüme",
+        proc_step4_desc: "Projeyi yayına alıyor, performansını ölçümlüyor ve sürdürülebilir büyüme için optimize ediyoruz.",
+
+        // FAQ
+        faq_subtitle: "Merak Edilenler",
+        faq_title: "Sık Sorulan Sorular",
+        faq_q1: "İNKA hangi alanlarda hizmet vermektedir?",
+        faq_a1: "İNKA; Kurumsal Danışmanlık, Yazılım Geliştirme, Yapay Zekâ Çözümleri, Medya Hizmetleri ve Dijital Pazarlama alanlarında uçtan uca entegre hizmet sunmaktadır.",
+        faq_q2: "Yazılım ve yapay zekâ projelerinde hangi teknolojileri kullanıyorsunuz?",
+        faq_a2: "Modern bulut mimarileri, React/Next.js, Python, güvenli API standartları ve kurumsal süreç otomasyonuna uygun gelişmiş yapay zekâ modelleri kullanıyoruz.",
+        faq_q3: "Video prodüksiyon ve reklam çekimi süreçleri nasıl işler?",
+        faq_a3: "Konsept geliştirme, senaryo, profesyonel ekipmanlarla çekim (4K/8K ve drone), renk derecelendirme ve ses tasarımı dahil anahtar teslim olarak tamamlanmaktadır.",
+        faq_q4: "Teklif ve keşif görüşmesi için ücret alınıyor mu?",
+        faq_a4: "Hayır. İlk keşif ve ihtiyaç belirleme toplantımız tamamen ücretsizdir. Projenizi dinleyip size özel kapsamlı yol haritası sunuyoruz.",
+
+        // Testimonials
+        test_subtitle: "Referans Görüşleri",
+        test_title: "Müşteri Yorumları",
+
+        // Blog
+        blog_subtitle: "Güncel Analizler",
+        blog_title: "Blog & İçgörüler",
+        blog_read_more: "Yazıyı Oku",
+        blog_cat_media: "Medya",
+        blog_cat_software: "Yazılım",
+        blog_cat_marketing: "Dijital Pazarlama",
+        blog_cat_tech: "Teknoloji",
+
         // Consulting Division
         cons_subtitle: "Geleceği Planlayın",
         cons_title: "İNKA Danışmanlık",
@@ -58,10 +123,8 @@ const translations = {
         cons_serv1_desc: "İşletmenizin mevcut durum analizini yaparak büyüme hedefleri, pazar konumlandırması ve yol haritalarını tasarlıyoruz.",
         cons_serv2_title: "İnsan Kaynakları Yönetimi",
         cons_serv2_desc: "Organizasyon şeması, performans değerlendirme sistemleri, yetenek yönetimi ve IK süreçlerinin yapılandırılması.",
-        cons_serv3_title: "Finansal Danışmanlık",
-        cons_serv3_desc: "Nakit akış yönetimi, mali analizler, bütçeleme sistemleri ve maliyet azaltma stratejilerinin uygulanması.",
-        cons_serv4_title: "Kurumsal Akademi ve Eğitim",
-        cons_serv4_desc: "Liderlik geliştirme, satış teknikleri ve kurumsal iletişim konularında ekiplerinize özel eğitim programları.",
+        cons_serv3_title: "Fizibilite Raporları",
+        cons_serv3_desc: "Projelerin uygulanabilirliğini ve potansiyelini analiz ederek karar süreçlerinizi destekleyen fizibilite raporları hazırlıyoruz.",
         cons_btn_all: "Tüm Danışmanlık Hizmetleri",
 
         // Media Division
@@ -74,8 +137,6 @@ const translations = {
         med_serv1_desc: "Tanıtım filmleri, YouTube programları, sosyal medya video serileri ve kurumsal etkinlik çekimleri.",
         med_serv2_title: "Sosyal Medya Yönetimi",
         med_serv2_desc: "Aylık içerik planlaması, grafik tasarım, etkileşim yönetimi ve marka dili oluşturma.",
-        med_serv3_title: "Dijital Reklam ve Pazarlama",
-        med_serv3_desc: "Meta (Facebook/Instagram), Google ve TikTok reklam kampanyalarının yönetimi ve raporlanması.",
         med_serv4_title: "Marka Kimliği Tasarımı",
         med_serv4_desc: "Logo tasarımı, kurumsal kimlik kılavuzları, ambalaj ve basılı materyal tasarımı.",
         med_btn_all: "Tüm Medya Hizmetleri",
@@ -146,7 +207,7 @@ const translations = {
         form_phone: "Telefon Numaranız",
         form_interest: "İlgilendiğiniz Hizmet Alanı *",
         form_select_opt: "Hizmet Seçiniz",
-        form_opt_cons: "İNKA Danışmanlık (Strateji, IK, Finans, Eğitim)",
+        form_opt_cons: "İNKA Danışmanlık (Strateji, IK, Fizibilite Raporları)",
         form_opt_med: "İNKA Medya (Video, Sosyal Medya, Reklam, Marka)",
         form_opt_both: "Her İkisi / Entegre Proje",
         form_msg: "Mesajınız *",
@@ -159,6 +220,8 @@ const translations = {
         // Contact Info
         info_address_title: "Ofis Adresi",
         info_phone_title: "Telefon & E-posta",
+        role_software_engineer: "Yazılım Mühendisi",
+        quick_whatsapp_title: "Hızlı WhatsApp Hattı",
 
         // Footer
         footer_about_text: "İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.",
@@ -170,11 +233,13 @@ const translations = {
 
         // Feedback / Toasts
         toast_success_form: "Mesajınız başarıyla iletildi! En kısa sürede dönüş sağlayacağız.",
+        toast_whatsapp_form: "Mesajınız WhatsApp üzerinden iletilmek üzere hazırlandı. Lütfen açılan pencerede gönderin.",
+        toast_error_send: "Mesaj gönderilemedi. Lütfen WhatsApp veya telefon ile ulaşın.",
         toast_success_news: "E-bülten aboneliğiniz başarıyla tamamlandı!",
         toast_error_form: "Lütfen tüm zorunlu alanları doğru doldurun.",
 
         // Map
-        map_popup_text: "<b>İNKA Danışmanlık & Medya</b><br>Spine Tower, Maslak"
+        map_popup_text: "<b>İNKA Danışmanlık & Medya</b><br>Refahiye, Haliliye / Şanlıurfa"
     },
     en: {
         // Navigation
@@ -221,6 +286,71 @@ const translations = {
         mvv_values_title: "Our Values",
         mvv_values_desc: "Innovation, quality orientation, sustainability, integrity and customer satisfaction are our core guidelines.",
 
+        
+        // Software Division
+        nav_software: "Software",
+        nav_blog: "Blog",
+        soft_subtitle: "Future Technologies",
+        soft_title: "İNKA Software & Artificial Intelligence",
+        soft_intro_p: "We develop scalable, high-performance enterprise software solutions, mobile applications, and AI automations that accelerate your business.",
+        soft_serv1_title: "Web Development & Enterprise Apps",
+        soft_serv1_desc: "Secure, modular, and high-performance enterprise web portals, CRM, and ERP systems.",
+        soft_serv2_title: "Mobile App Development",
+        soft_serv2_desc: "Intuitive, smooth, and secure native mobile applications for iOS and Android.",
+        soft_serv3_title: "E-Commerce & Payment Systems",
+        soft_serv3_desc: "High-conversion omnichannel e-commerce platforms with secure payment gateway integration.",
+        soft_serv4_title: "AI & Workflow Automation",
+        soft_serv4_desc: "Data analytics, AI-powered decision support platforms, and smart process automations.",
+        soft_btn_all: "All Software Solutions",
+
+        // Why Inka & Process
+        why_subtitle: "Our Edge",
+        why_title: "Why Choose İNKA?",
+        why_feat1_title: "Integrated Power: Software, Media & Strategy",
+        why_feat1_desc: "We manage your digital, media, and operational needs under one unified roof with cross-disciplinary synergy.",
+        why_feat2_title: "Data & Results Driven",
+        why_feat2_desc: "We base all strategic decisions on analytics, market research, and demonstrable return on investment (ROI).",
+        why_feat3_title: "Cutting-Edge Tech & AI",
+        why_feat3_desc: "We elevate your business with modern cloud architectures and intelligent AI workflow automations.",
+        why_feat4_title: "Award-Winning Creative Vision",
+        why_feat4_desc: "We amplify your voice with cinematic video production, aerial drone cinematography, and iconic brand identities.",
+
+        proc_subtitle: "Step-by-Step Success",
+        proc_title: "Our Working Process",
+        proc_step1_title: "1. Discovery & Analysis",
+        proc_step1_desc: "We rigorously analyze your existing business dynamics, objectives, and market positioning.",
+        proc_step2_title: "2. Strategy & Architecture",
+        proc_step2_desc: "We design the technical, creative, and financial roadmap that takes you to your targets efficiently.",
+        proc_step3_title: "3. Production & Engineering",
+        proc_step3_desc: "From code to production sets, we craft each component with uncompromising precision.",
+        proc_step4_title: "4. Launch & Scaling",
+        proc_step4_desc: "We deploy the solution, monitor performance metrics, and optimize for sustainable long-term scale.",
+
+        // FAQ
+        faq_subtitle: "Common Questions",
+        faq_title: "Frequently Asked Questions",
+        faq_q1: "What domains does İNKA operate in?",
+        faq_a1: "İNKA operates across 5 core pillars: Management Consulting, Software Engineering, AI Solutions, Media Services, and Digital Marketing.",
+        faq_q2: "What technologies do you utilize in software and AI projects?",
+        faq_a2: "Modern cloud architectures, React/Next.js, Python, secure enterprise APIs, and cutting-edge LLM models for workflow automation.",
+        faq_q3: "How does the video production process work?",
+        faq_a3: "Turnkey delivery covering concept design, scripting, 4K/8K and drone cinematography, color grading, and sound design.",
+        faq_q4: "Is the initial discovery consultation free of charge?",
+        faq_a4: "Yes. Our initial discovery session is entirely complimentary. We analyze your project and provide a tailored strategic roadmap.",
+
+        // Testimonials
+        test_subtitle: "Client Feedback",
+        test_title: "What Our Clients Say",
+
+        // Blog
+        blog_subtitle: "Latest Insights",
+        blog_title: "Blog & Industry Insights",
+        blog_read_more: "Read Article",
+        blog_cat_media: "Media",
+        blog_cat_software: "Software",
+        blog_cat_marketing: "Digital Marketing",
+        blog_cat_tech: "Technology",
+
         // Consulting Division
         cons_subtitle: "Plan The Future",
         cons_title: "İNKA Consulting",
@@ -231,10 +361,8 @@ const translations = {
         cons_serv1_desc: "We conduct current state analysis of your business and design growth objectives, market positioning, and roadmaps.",
         cons_serv2_title: "Human Resources Management",
         cons_serv2_desc: "Structuring organization charts, performance evaluation systems, talent management, and HR processes.",
-        cons_serv3_title: "Financial Advisory",
-        cons_serv3_desc: "Implementation of cash flow management, financial analysis, budgeting systems, and cost reduction strategies.",
-        cons_serv4_title: "Corporate Academy & Training",
-        cons_serv4_desc: "Custom training programs for your teams in leadership development, sales techniques, and corporate communication.",
+        cons_serv3_title: "Feasibility Reports",
+        cons_serv3_desc: "We prepare feasibility reports that analyze project viability and potential to support your decision-making.",
         cons_btn_all: "All Consulting Services",
 
         // Media Division
@@ -247,8 +375,6 @@ const translations = {
         med_serv1_desc: "Promotional films, YouTube programs, social media video series, and corporate event shootings.",
         med_serv2_title: "Social Media Management",
         med_serv2_desc: "Monthly content planning, graphic design, interaction management, and brand language creation.",
-        med_serv3_title: "Digital Ads & Marketing",
-        med_serv3_desc: "Management and reporting of Facebook, Instagram, Google, and TikTok ad campaigns.",
         med_serv4_title: "Brand Identity Design",
         med_serv4_desc: "Logo design, corporate identity guidelines, packaging, and printed materials design.",
         med_btn_all: "All Media Services",
@@ -319,7 +445,7 @@ const translations = {
         form_phone: "Your Phone Number",
         form_interest: "Service Area of Interest *",
         form_select_opt: "Choose Service",
-        form_opt_cons: "İNKA Consulting (Strategy, HR, Finance, Training)",
+        form_opt_cons: "İNKA Consulting (Strategy, HR, Feasibility Reports)",
         form_opt_med: "İNKA Media (Video, Social, Ads, Branding)",
         form_opt_both: "Both / Integrated Project",
         form_msg: "Your Message *",
@@ -332,6 +458,8 @@ const translations = {
         // Contact Info
         info_address_title: "Office Address",
         info_phone_title: "Phone & Email",
+        role_software_engineer: "Software Engineer",
+        quick_whatsapp_title: "Quick WhatsApp Support",
 
         // Footer
         footer_about_text: "İNKA Consulting & Media is your professional business partner carrying your brand to the future with corporate management strategies and creative media solutions.",
@@ -343,11 +471,13 @@ const translations = {
 
         // Feedback / Toasts
         toast_success_form: "Your message has been sent successfully! We will get back to you soon.",
+        toast_whatsapp_form: "Your message is ready to be sent via WhatsApp. Please press send in the window that opens.",
+        toast_error_send: "Your message could not be sent. Please reach us via WhatsApp or phone.",
         toast_success_news: "Your newsletter subscription has been successfully completed!",
         toast_error_form: "Please fill all required fields correctly.",
 
         // Map
-        map_popup_text: "<b>İNKA Consulting & Media</b><br>Spine Tower, Maslak"
+        map_popup_text: "<b>İNKA Consulting & Media</b><br>Refahiye, Haliliye / Şanlıurfa"
     }
 };
 
@@ -660,5 +790,3 @@ window.filmsDatabase = filmsDatabase;
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = { translations, filmsDatabase };
 }
-
-

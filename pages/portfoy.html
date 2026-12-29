@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -6,13 +6,19 @@
     <title>Portföy | İNKA Danışmanlık & Medya</title>
     
     <!-- Meta Tags for SEO -->
-    <meta name="description" content="İNKA Danışmanlık & Medya başarı hikayeleri ve portföyü. Kurumsal yönetim, dijital pazarlama, video prodüksiyon ve marka projelerimizi inceleyin.">
+    <meta name="description" content="İNKA Danışmanlık & Medya başarı hikayeleri ve portföyü. Kurumsal yönetim, video prodüksiyon, sosyal medya yönetimi ve marka projelerimizi inceleyin.">
     <meta name="keywords" content="portföy, başarı hikayeleri, vaka analizleri, danışmanlık projeleri, medya çalışmaları, inka referanslar">
     <meta name="author" content="İNKA">
     <meta name="robots" content="index, follow">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="../images/inka-logo-transparent.png">
+    <!-- Favicon & Touch Icons (Google SERP & Modern Browsers) -->
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,25 +26,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     
     <!-- Main CSS -->
-    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/styles.css?v=20261220">
 </head>
 <body data-page="portfoy">
 
     <!-- ===== Full-Page Logo Background Watermark ===== -->
     <div class="body-logo-watermark" aria-hidden="true">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-main">
-        <img src="../images/inka-logo-transparent.png" alt="" class="body-watermark-img body-watermark-secondary">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-main">
+        <img src="../images/inka-logo-transparent.webp?v=20261220" alt="" class="body-watermark-img body-watermark-secondary">
     </div>
 
     <!-- Header / Navigation -->
     <header class="main-header">
         <div class="container header-container">
             <a href="../index.html" class="logo-area">
-                <img src="../images/inka-logo-transparent.png" alt="İNKA Logo Icon" class="logo-icon">
-                <span class="logo-text">İNKA <small>DANIŞMANLIK & MEDYA</small></span>
+                <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo Icon" class="logo-icon">
+                <span class="logo-divider" aria-hidden="true"></span><span class="logo-tagline">DANIŞMANLIK & MEDYA</span>
             </a>
             
             <!-- Mobile Menu Toggle -->
@@ -53,8 +60,10 @@
                     <li><a href="../index.html" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" class="nav-link" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" class="nav-link" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" class="nav-link" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" class="nav-link" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" class="nav-link" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" class="nav-link" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" class="nav-link active" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -70,8 +79,15 @@
     <main>
         
         <!-- Portfolio Showcase Section -->
-        <section id="portfolio" class="portfolio-section sec-padding dark-bg" style="padding-top: calc(var(--header-height) + 60px);">
+        <section id="portfolio" class="portfolio-section sec-padding dark-bg" style="padding-top: calc(var(--header-height) + 40px);">
             <div class="container">
+                <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                    <ol class="breadcrumb-list">
+                        <li class="breadcrumb-item"><a href="../index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+                        <li class="breadcrumb-separator">/</li>
+                        <li class="breadcrumb-item active" aria-current="page">Portföy</li>
+                    </ol>
+                </nav>
                 <div class="sec-title text-center scroll-reveal">
                     <span class="section-subtitle primary-color" data-i18n="port_subtitle">Sinematik Portföy</span>
                     <h1 class="section-title" data-i18n="port_title">Kısa Film & Belgesel Yapımlarımız</h1>
@@ -94,7 +110,7 @@
                             <div class="portfolio-img-wrapper">
                                 <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
                                 <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 14 Dk</span>
-                                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="Kökler ve Gölgeler">
+                                <img src="../images/portfolio/kokler-ve-golgeler.webp" alt="Kökler ve Gölgeler">
                                 <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
                                     <i class="fa-solid fa-play"></i>
                                 </div>
@@ -118,7 +134,7 @@
                             <div class="portfolio-img-wrapper">
                                 <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
                                 <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 26 Dk</span>
-                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Anadolu'nun Zanaatkarları">
+                                <img src="../images/portfolio/anadolunun-zanaatkarlari.webp" alt="Anadolu'nun Zanaatkarları">
                                 <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
                                     <i class="fa-solid fa-play"></i>
                                 </div>
@@ -142,7 +158,7 @@
                             <div class="portfolio-img-wrapper">
                                 <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
                                 <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 18 Dk</span>
-                                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="Sessiz Çığlık">
+                                <img src="../images/portfolio/sessiz-ciglik.webp" alt="Sessiz Çığlık">
                                 <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
                                     <i class="fa-solid fa-play"></i>
                                 </div>
@@ -166,7 +182,7 @@
                             <div class="portfolio-img-wrapper">
                                 <span class="badge-pill-type" data-i18n="cinema_badge_film">Kısa Film</span>
                                 <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 21 Dk</span>
-                                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="Dönüşümün Eşiğinde">
+                                <img src="../images/portfolio/yazilim-platform.webp" alt="Dönüşümün Eşiğinde">
                                 <div class="video-play-pulse-btn" title="Filmi İzle & Yazıyı Oku">
                                     <i class="fa-solid fa-play"></i>
                                 </div>
@@ -190,7 +206,7 @@
                             <div class="portfolio-img-wrapper">
                                 <span class="badge-pill-type" data-i18n="cinema_badge_doc">Belgesel</span>
                                 <span class="badge-pill-duration"><i class="fa-regular fa-clock"></i> 24 Dk</span>
-                                <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=80" alt="Hafızanın İzinde">
+                                <img src="../images/portfolio/mobil-app.webp" alt="Hafızanın İzinde">
                                 <div class="video-play-pulse-btn" title="Belgeseli İzle & Yazıyı Oku">
                                     <i class="fa-solid fa-play"></i>
                                 </div>
@@ -243,8 +259,7 @@
         <div class="container footer-grid grid-4">
             <div class="footer-about">
                 <a href="../index.html" class="footer-logo">
-                    <img src="../images/inka-logo-transparent.png" alt="İNKA Logo">
-                    <span>İNKA</span>
+                    <img src="../images/inka-logo-sm.webp?v=20261220" alt="İNKA Logo">
                 </a>
                 <p data-i18n="footer_about_text">İNKA Danışmanlık & Medya, kurumsal yönetim stratejileri ve yaratıcı medya çözümleriyle markanızı geleceğe taşıyan profesyonel iş ortağınızdır.</p>
                 <div class="social-links">
@@ -261,8 +276,10 @@
                     <li><a href="../index.html" data-i18n="nav_home">Ana Sayfa</a></li>
                     <li><a href="hakkimizda.html" data-i18n="nav_about">Hakkımızda</a></li>
                     <li><a href="danismanlik.html" data-i18n="nav_consulting">Danışmanlık</a></li>
-                    <li><a href="medya.html" data-i18n="nav_media">Medya</a></li>
-                    <li><a href="../insaat/index.html" data-i18n="nav_construction" target="_blank">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
+                    <li><a href="../medya/index.html" data-i18n="nav_media">Medya</a></li>
+                    <li><a href="../yazilim/index.html" data-i18n="nav_software">Yazılım</a></li>
+                    <li><a href="../blog/index.html" data-i18n="nav_blog">Blog</a></li>
+                    <li><a href="https://insaat.xn--inkadanmanlk-74be99d.com/" data-i18n="nav_construction" target="_blank" rel="noopener noreferrer">İnşaat <i class="fa-solid fa-up-right-from-square" style="font-size: 0.72rem; margin-left: 2px;"></i></a></li>
                     <li><a href="portfoy.html" data-i18n="nav_portfolio">Portföy</a></li>
                     <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
                 </ul>
@@ -275,7 +292,7 @@
                     <li data-i18n="cons_serv2_title">İnsan Kaynakları Yönetimi</li>
                     <li data-i18n="med_serv1_title">Video Prodüksiyon & Reklam</li>
                     <li data-i18n="med_serv2_title">Sosyal Medya Yönetimi</li>
-                    <li data-i18n="med_serv3_title">Dijital Reklam ve Pazarlama</li>
+                    <li data-i18n="med_serv4_title">Marka Kimliği Tasarımı</li>
                 </ul>
             </div>
             
@@ -301,7 +318,7 @@
         <span class="modal-close" id="modalClose">&times;</span>
         <div class="modal-content-wrapper">
             <div class="modal-img-container">
-                <img id="modalImg" src="" alt="Project Image">
+                <img id="modalImg" alt="Project Image">
             </div>
             <div class="modal-info-container">
                 <span class="modal-cat" id="modalCat">Kategori</span>
@@ -320,7 +337,7 @@
             <div class="video-modal-scrollable">
                 <!-- Video Player Container -->
                 <div class="video-iframe-responsive">
-                    <iframe id="videoLightboxIframe" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe id="videoLightboxIframe" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
                 
                 <!-- Film Header & Metadata -->
@@ -381,17 +398,17 @@
     <!-- Floating Side Quick Contact & Social Dock -->
     <aside class="floating-contact-bar" aria-label="Hızlı İletişim ve Sosyal Medya">
         <!-- WhatsApp -->
-        <a href="https://wa.me/905555555555?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
+        <a href="https://wa.me/905512422148?text=Merhaba%2C%20%C4%B0NKA%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum." target="_blank" rel="noopener noreferrer" class="dock-btn dock-wp" aria-label="WhatsApp">
             <i class="fa-brands fa-whatsapp"></i>
             <span class="dock-tooltip" data-i18n="dock_wp">WhatsApp'tan Yazın</span>
         </a>
         <!-- Mail -->
-        <a href="mailto:info@inkagrup.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
+        <a href="mailto:servan.benek123@gmail.com?subject=%C4%B0NKA%20%C4%B0leti%C5%9Fim%20Talebi" class="dock-btn dock-mail" aria-label="E-Posta">
             <i class="fa-solid fa-envelope"></i>
             <span class="dock-tooltip" data-i18n="dock_mail">E-Posta Gönderin</span>
         </a>
         <!-- Phone -->
-        <a href="tel:+902120000000" class="dock-btn dock-phone" aria-label="Telefon">
+        <a href="tel:+905512422148" class="dock-btn dock-phone" aria-label="Telefon">
             <i class="fa-solid fa-phone"></i>
             <span class="dock-tooltip" data-i18n="dock_phone">Hemen Arayın</span>
         </a>
@@ -416,7 +433,8 @@
     <div class="toast-container" id="toastContainer"></div>
 
     <!-- Translations & Main JS Application -->
-    <script src="../js/translations.js"></script>
-    <script src="../js/app.js"></script>
+    <script src="../js/translations.js?v=20261220b"></script>
+    <script src="../js/app.js?v=20261220b"></script>
+    <script src="../js/i18n-auto.js?v=20261220b" defer></script>
 </body>
 </html>

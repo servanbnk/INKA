@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
             toast_success_form: "Mesajınız başarıyla iletildi! En kısa sürede dönüş sağlayacağız.",
             toast_success_news: "E-bülten aboneliğiniz başarıyla tamamlandı!",
             toast_error_form: "Lütfen tüm zorunlu alanları doğru doldurun.",
-            map_popup_text: "<b>İNKA Danışmanlık & Medya</b><br>Spine Tower, Maslak"
+            map_popup_text: "<b>İNKA Danışmanlık & Medya</b><br>Refahiye, Haliliye / Şanlıurfa"
         },
         en: {
             nav_home: "Home",
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
             toast_success_form: "Your message has been sent successfully! We will get back to you soon.",
             toast_success_news: "Your newsletter subscription has been successfully completed!",
             toast_error_form: "Please fill all required fields correctly.",
-            map_popup_text: "<b>İNKA Consulting & Media</b><br>Spine Tower, Maslak"
+            map_popup_text: "<b>İNKA Consulting & Media</b><br>Refahiye, Haliliye / Şanlıurfa"
         }
     };
 
@@ -68,9 +68,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else if (translationKey === 'map_popup_text') {
                     // Handled inside map setup
                 } else if (element.querySelector('i')) {
-                    // Preserve FontAwesome icon markup
-                    const icon = element.querySelector('i').outerHTML;
-                    element.innerHTML = translationText + ' ' + icon;
+                    // Preserve FontAwesome icon position (leading vs trailing)
+                    const iconEl = element.querySelector('i');
+                    const iconHTML = iconEl.outerHTML;
+                    const firstChild = element.firstChild;
+                    const iconIsLeading = firstChild === iconEl || (firstChild && firstChild.nodeType === 3 && firstChild.textContent.trim() === '' && firstChild.nextSibling === iconEl);
+                    element.innerHTML = iconIsLeading
+                        ? (iconHTML + ' ' + translationText)
+                        : (translationText + ' ' + iconHTML);
                 } else {
                     element.textContent = translationText;
                 }
@@ -114,42 +119,25 @@ document.addEventListener('DOMContentLoaded', () => {
         const path = window.location.pathname.toLowerCase().replace(/\\/g, '/');
         const pageAttr = document.body.getAttribute('data-page');
 
+        // Resolve each link to its site section so "medya/index.html" is never mistaken for the home page
+        const sectionOf = (link) => {
+            if (link.hostname && link.hostname !== window.location.hostname) return 'external';
+            const p = (link.pathname || '').toLowerCase();
+            const keys = ['hakkimizda', 'danismanlik', 'medya', 'yazilim', 'blog', 'portfoy', 'iletisim'];
+            const hits = keys.map(k => [k, p.indexOf('/' + k)]).filter(([, i]) => i >= 0).sort((x, y) => x[1] - y[1]);
+            return hits.length ? hits[0][0] : 'home';
+        };
+        const pageAliases = { about: 'hakkimizda' };
+
+        const currentSection = pageAttr
+            ? (pageAliases[pageAttr] || pageAttr)
+            : sectionOf({ hostname: window.location.hostname, pathname: path });
+
         navLinks.forEach(link => {
-            const href = (link.getAttribute('href') || '').toLowerCase();
-            let isActive = false;
-
-            if (pageAttr) {
-                if (pageAttr === 'home' && (href.endsWith('index.html') || href === '#' || href === './index.html' || href === '../index.html') && !href.includes('insaat') && !href.includes('pages/')) {
-                    isActive = true;
-                } else if (pageAttr === 'about' && href.includes('hakkimizda')) {
-                    isActive = true;
-                } else if (pageAttr === 'danismanlik' && href.includes('danismanlik')) {
-                    isActive = true;
-                } else if (pageAttr === 'medya' && href.includes('medya')) {
-                    isActive = true;
-                } else if (pageAttr === 'portfoy' && href.includes('portfoy')) {
-                    isActive = true;
-                } else if (pageAttr === 'iletisim' && href.includes('iletisim')) {
-                    isActive = true;
-                }
-            } else {
-                // Fallback via URL inspection
-                if (path.includes('hakkimizda') && href.includes('hakkimizda')) isActive = true;
-                else if (path.includes('danismanlik') && href.includes('danismanlik')) isActive = true;
-                else if (path.includes('medya') && href.includes('medya')) isActive = true;
-                else if (path.includes('portfoy') && href.includes('portfoy')) isActive = true;
-                else if (path.includes('iletisim') && href.includes('iletisim')) isActive = true;
-                else if ((path.endsWith('/') || path.endsWith('index.html')) && !path.includes('insaat') && !path.includes('pages/')) {
-                    if (href === '#' || href === 'index.html' || href === './index.html' || href === '../index.html') isActive = true;
-                }
-            }
-
-            if (isActive) {
-                link.classList.add('active');
-            } else if (pageAttr) {
-                // If data-page is explicitly set, ensure other links aren't marked active by default
-                link.classList.remove('active');
-            }
+            const isActive = sectionOf(link) === currentSection;
+            link.classList.toggle('active', isActive);
+            if (isActive) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
         });
     }
 
@@ -163,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 header.classList.remove('scrolled');
             }
-        });
+        }, { passive: true });
         // Check initial scroll state
         if (window.scrollY > 40) header.classList.add('scrolled');
     }
@@ -487,7 +475,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!videoLightboxModal) return;
         videoLightboxModal.classList.remove('active');
         if (videoLightboxIframe) {
-            videoLightboxIframe.setAttribute('src', '');
+            videoLightboxIframe.setAttribute('src', 'about:blank');
         }
         document.body.style.overflow = 'auto';
     };
@@ -631,6 +619,40 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 4000);
     }
 
+    // --------------------------------------------------------------------------
+    // Lead delivery: if INKA_CONFIG.formEndpoint is set (e.g. a Formspree URL)
+    // the form is POSTed there; otherwise the message is handed to WhatsApp so
+    // that no enquiry is silently lost on this static site.
+    // --------------------------------------------------------------------------
+    const INKA_CONFIG = Object.assign({
+        formEndpoint: '',
+        whatsappNumber: '905512422148'
+    }, window.INKA_CONFIG || {});
+
+    function submitLead(data) {
+        if (INKA_CONFIG.formEndpoint) {
+            return fetch(INKA_CONFIG.formEndpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(data)
+            }).then((res) => {
+                if (!res.ok) throw new Error('Form endpoint error');
+                return 'endpoint';
+            });
+        }
+        const lines = [
+            'Merhaba İNKA, web sitenizden yazıyorum.',
+            'Ad Soyad: ' + data.name,
+            data.email ? 'E-posta: ' + data.email : '',
+            data.phone ? 'Telefon: ' + data.phone : '',
+            data.interest ? 'İlgi Alanı: ' + data.interest : '',
+            'Mesaj: ' + data.message
+        ].filter(Boolean);
+        const url = 'https://wa.me/' + INKA_CONFIG.whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener');
+        return Promise.resolve('whatsapp');
+    }
+
     if (contactForm) {
         // Pre-select service area if provided in URL query parameters (e.g. ?interest=danismanlik)
         const urlParams = new URLSearchParams(window.location.search);
@@ -715,14 +737,32 @@ document.addEventListener('DOMContentLoaded', () => {
             if (btnText) btnText.classList.add('hidden');
             if (btnSpinner) btnSpinner.classList.remove('hidden');
 
-            setTimeout(() => {
-                showToast(dict.toast_success_form || "Mesajınız başarıyla iletildi!", 'success');
-                contactForm.reset();
+            const phoneInput = document.getElementById('phone');
+            const payload = {
+                name: nameInput.value.trim(),
+                email: emailInput.value.trim(),
+                phone: phoneInput ? phoneInput.value.trim() : '',
+                interest: interestInput.value,
+                message: messageInput.value.trim(),
+                page: window.location.href
+            };
 
+            const resetButton = () => {
                 if (formSubmitBtn) formSubmitBtn.disabled = false;
                 if (btnText) btnText.classList.remove('hidden');
                 if (btnSpinner) btnSpinner.classList.add('hidden');
-            }, 1200);
+            };
+
+            submitLead(payload)
+                .then((channel) => {
+                    const msg = channel === 'whatsapp'
+                        ? (dict.toast_whatsapp_form || 'Mesajınız WhatsApp üzerinden iletilmek üzere hazırlandı. Lütfen açılan pencerede gönderin.')
+                        : (dict.toast_success_form || 'Mesajınız başarıyla iletildi!');
+                    showToast(msg, 'success');
+                    contactForm.reset();
+                })
+                .catch(() => showToast(dict.toast_error_send || 'Mesaj gönderilemedi. Lütfen WhatsApp veya telefon ile ulaşın.', 'error'))
+                .finally(resetButton);
         });
     }
 
@@ -745,9 +785,32 @@ document.addEventListener('DOMContentLoaded', () => {
     // 8. Leaflet Interactive Map Initialization
     // ==========================================================================
     const mapElement = document.getElementById('map');
-    if (mapElement && typeof L !== 'undefined') {
-        const latitude = 41.1124;
-        const longitude = 29.0205;
+
+    // Leaflet is loaded on demand (only when the map is about to scroll into view)
+    const loadLeaflet = () => {
+        if (window.L) return Promise.resolve();
+        if (window.__leafletPromise) return window.__leafletPromise;
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+        css.integrity = 'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';
+        css.crossOrigin = '';
+        document.head.appendChild(css);
+        window.__leafletPromise = new Promise((resolve, reject) => {
+            const js = document.createElement('script');
+            js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+            js.integrity = 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';
+            js.crossOrigin = '';
+            js.onload = resolve;
+            js.onerror = reject;
+            document.head.appendChild(js);
+        });
+        return window.__leafletPromise;
+    };
+
+    const initMap = () => {
+        const latitude = 37.1770746;
+        const longitude = 38.7984776;
 
         const map = L.map('map', {
             center: [latitude, longitude],
@@ -770,7 +833,48 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const mapMarker = L.marker([latitude, longitude], { icon: customIcon }).addTo(map);
         const dict = langDict[currentLang] || langDict.tr;
-        mapMarker.bindPopup(dict.map_popup_text || "<b>İNKA Danışmanlık & Medya</b><br>Spine Tower, Maslak");
+        mapMarker.bindPopup(dict.map_popup_text || "<b>İNKA Danışmanlık & Medya</b><br>Refahiye, Haliliye / Şanlıurfa");
         window.mapMarker = mapMarker;
+    };
+
+    if (mapElement) {
+        const startMap = () => loadLeaflet().then(initMap).catch(() => {
+            mapElement.innerHTML = '<a class="map-fallback-link" href="https://www.google.com/maps?q=37.1770746,38.7984776" target="_blank" rel="noopener noreferrer">Haritada görüntüle</a>';
+        });
+        if ('IntersectionObserver' in window) {
+            const mapObserver = new IntersectionObserver((entries) => {
+                if (entries.some(e => e.isIntersecting)) {
+                    mapObserver.disconnect();
+                    startMap();
+                }
+            }, { rootMargin: '400px 0px' });
+            mapObserver.observe(mapElement);
+        } else {
+            startMap();
+        }
     }
+    // ==========================================================================
+    // 9. FAQ Accordion & Quote Request Handler
+    // ==========================================================================
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isActive = item.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+            if (!isActive) item.classList.add('active');
+        });
+    });
+
+    // Quote Modal / Form Handler
+    const quoteForm = document.getElementById('quoteForm');
+    if (quoteForm) {
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const dict = langDict[currentLang] || langDict.tr;
+            showToast(dict.toast_success_form || "Talebiniz başarıyla alındı! Uzmanlarımız en kısa sürede sizinle iletişime geçecektir.", 'success');
+            quoteForm.reset();
+        });
+    }
+
 });
